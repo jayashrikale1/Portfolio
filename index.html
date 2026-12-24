@@ -7,8 +7,7 @@
 <meta name="description" content="Jayshri Kale – Full Stack Developer in Pune with 3+ years building Laravel, React and Node.js SaaS platforms, REST APIs and AI automation.">
 <meta property="og:title" content="Jayshri Kale – Full Stack Developer">
 <meta property="og:description" content="Laravel · React · Node.js · SaaS platforms, REST APIs and AI automation.">
-<meta property="og:image" content="assets/profile.jpg">
-<link rel="icon" href="assets/profile.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%234f46e5%22/%3E%3Ctext x=%2232%22 y=%2242%22 font-family=%22Arial%22 font-weight=%22700%22 font-size=%2228%22 fill=%22white%22 text-anchor=%22middle%22%3EJK%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
@@ -70,7 +69,7 @@ nav .container{display:flex;align-items:center;justify-content:space-between;hei
 .socials a{width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;color:var(--muted);transition:all .15s}
 .socials a:hover{color:#fff;background:var(--brand);border-color:var(--brand)}
 .photo-wrap{position:relative;justify-self:center}
-.photo-wrap img{width:320px;height:340px;object-fit:cover;border-radius:24px;box-shadow:var(--shadow);border:6px solid var(--card)}
+.avatar{width:320px;height:340px;border-radius:24px;box-shadow:var(--shadow);border:6px solid var(--card);background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.25),transparent 45%),linear-gradient(135deg,#4f46e5,#7c3aed 55%,#db2777);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff}.avatar span{font-size:6.5rem;font-weight:800;letter-spacing:-.04em;line-height:1}.avatar small{margin-top:10px;font-size:.95rem;font-weight:600;opacity:.9;letter-spacing:.04em}
 .photo-wrap .chip{position:absolute;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:12px;padding:10px 14px;font-size:.85rem;font-weight:600;display:flex;align-items:center;gap:8px}
 .photo-wrap .chip i{color:var(--brand)}
 .chip.c1{left:-40px;top:40px}.chip.c2{right:-30px;bottom:50px}
@@ -167,7 +166,7 @@ footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:
 
 @media (max-width:960px){
   .hero .container,.featured,.contact-grid,.two{grid-template-columns:1fr}
-  .photo-wrap{order:-1}.photo-wrap img{width:240px;height:256px}
+  .photo-wrap{order:-1}.avatar{width:240px;height:256px}.avatar span{font-size:5rem}
   .chip.c1{left:-20px}.chip.c2{right:-20px}
   .about-grid,.grid,.skills,.certs{grid-template-columns:1fr 1fr}
   .stats{grid-template-columns:1fr 1fr}
@@ -222,7 +221,7 @@ footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:
       </div>
     </div>
     <div class="photo-wrap">
-      <img src="assets/profile.jpg" alt="Jayshri Kale">
+      <div class="avatar" role="img" aria-label="Jayshri Kale"><span>JK</span><small>Full Stack Developer</small></div>
       <div class="chip c1"><i class="fab fa-laravel"></i> Laravel 8 – 13</div>
       <div class="chip c2"><i class="fas fa-robot"></i> AI &amp; Automation</div>
     </div>
