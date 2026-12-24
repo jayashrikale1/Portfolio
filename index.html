@@ -1,3588 +1,555 @@
 <!DOCTYPE html>
-<html lang="en">
-
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Jayshri Kale - Full Stack Developer</title>
-        <!-- Add these in your <head> section -->
-        <link rel="stylesheet"
-            href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
-        <link rel="stylesheet"
-            href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
-        <!-- Bootstrap CSS -->
-        <link
-            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
-            rel="stylesheet">
-        <link
-            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-            rel="stylesheet">
-
-        <!-- Font Awesome -->
-        <link
-            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-            rel="stylesheet">
-
-        <!-- Owl Carousel -->
-        <link rel="stylesheet"
-            href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
-        <link rel="stylesheet"
-            href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
-
-        <!-- AOS Animation Library -->
-        <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
-            rel="stylesheet">
-
-        <!-- Google Fonts -->
-        <link
-            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-            rel="stylesheet">
-        <!-- AOS CSS -->
-        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-
-        <!-- Font Awesome -->
-        <link rel="stylesheet"
-            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-
-        <!-- Bootstrap CSS -->
-        <link
-            href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
-            rel="stylesheet">
-
-        <!-- Bootstrap CSS -->
-        <link
-            href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
-            rel="stylesheet">
-        <!-- Font Awesome -->
-        <link
-            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-            rel="stylesheet">
-        <link
-            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-            rel="stylesheet">
-        <!-- Bootstrap CSS -->
-        <link
-            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
-            rel="stylesheet">
-        <!-- Font Awesome for Icons -->
-        <link
-            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-            rel="stylesheet">
-        <!-- AOS CSS for Scroll Animations -->
-        <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
-            rel="stylesheet">
-        <!-- WOW.js for Bounce Animations -->
-        <link
-            href="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/css/libs/animate.css"
-            rel="stylesheet">
-
-            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-
-        <style>
-        :root {
-            --primary-color: #4d13d1;
-            --secondary-color: #fe4a57;
-            --accent-color: #17a2b8;
-            --dark-color: #1a1a1a;
-            --light-color: #f8f9fa;
-            --gradient: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-        }
-
-
-
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar {
-            width: 10px;
-        }
-
-        ::-webkit-scrollbar-track {
-            background: var(--light-color);
-        }
-
-        ::-webkit-scrollbar-thumb {
-            background: var(--primary-color);
-            border-radius: 5px;
-        }
-
-        /* Global Styles */
-        body {
-            font-family: 'Poppins', sans-serif;
-            overflow-x: hidden;
-            scroll-behavior: smooth;
-        }
-
-        .section-padding {
-            padding: 100px 0;
-        }
-
-        .section-title {
-            margin-bottom: 60px;
-            text-align: center;
-        }
-
-        .section-title h2 {
-            font-size: 2.5rem;
-            font-weight: 700;
-            position: relative;
-            display: inline-block;
-            margin-bottom: 20px;
-        }
-
-        .section-title h2::before {
-            content: '';
-            position: absolute;
-            width: 50%;
-            height: 4px;
-            background: var(--gradient);
-            bottom: -10px;
-            left: 50%;
-            transform: translateX(-50%);
-            border-radius: 2px;
-        }
-
-        .section-title p {
-            color: #6c757d;
-            max-width: 700px;
-            margin: 0 auto;
-            font-size: 21px !important;
-
-        }
-
-        /* Navbar Styles */
-        .navbar {
-            transition: all 0.3s ease;
-            padding: 15px 0;
-        }
-
-        .navbar.scrolled {
-            background: rgba(255, 255, 255, 0.95);
-            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
-            padding: 10px 0;
-        }
-
-        .navbar-brand {
-            font-weight: 700;
-            font-size: 1.8rem;
-            color: #fd4a58 !important;
-            letter-spacing: 1px;
-        }
-
-        .nav-link {
-            font-weight: 500;
-            margin: 0 10px;
-            position: relative;
-            padding: 8px 0;
-        }
-
-        .nav-link::after {
-            content: '';
-            position: absolute;
-            width: 0;
-            height: 2px;
-            background: var(--gradient);
-            bottom: 0;
-            left: 0;
-            transition: width 0.3s ease;
-        }
-
-        .nav-link:hover::after {
-            width: 100%;
-        }
-
-        /* Hero Section */
-        .hero {
-            height: 100vh;
-            background: var(--gradient);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .hero::before {
-            content: '';
-            position: absolute;
-            width: 100%;
-            height: 100%;
-            background: url('/api/placeholder/1920/1080') center/cover;
-            opacity: 0.1;
-            animation: pulse 4s infinite;
-        }
-
-        @keyframes pulse {
-            0% {
-                opacity: 0.1;
-            }
-
-            50% {
-                opacity: 0.2;
-            }
-
-            100% {
-                opacity: 0.1;
-            }
-        }
-
-        .hero-content {
-            position: relative;
-            z-index: 1;
-            text-align: center;
-            padding: 0 15px;
-        }
-
-        .hero-title {
-            font-size: 4rem;
-            font-weight: 800;
-            margin-bottom: 20px;
-            background: linear-gradient(45deg, #fff, #f0f0f0);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-        }
-
-        .hero-subtitle {
-            font-size: 1.5rem;
-            margin-bottom: 30px;
-            color: rgba(255, 255, 255, 0.9);
-            font-weight: 300;
-        }
-
-        .hero-buttons {
-            display: flex;
-            gap: 20px;
-            justify-content: center;
-            margin-top: 40px;
-        }
-
-        .hero-btn {
-            padding: 15px 40px;
-            border-radius: 30px;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            transition: all 0.3s ease;
-        }
-
-        .hero-btn-primary {
-            background: white;
-            color: var(--primary-color);
-        }
-
-        .hero-btn-outline {
-            border: 2px solid white;
-            color: white;
-        }
-
-        .hero-btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
-        }
-
-        /* Social Icons */
-        .social-icons {
-            display: flex;
-            gap: 15px;
-            justify-content: center;
-            margin-top: 40px;
-        }
-
-        .social-icon {
-            width: 45px;
-            height: 45px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: rgba(255, 255, 255, 0.1);
-            color: white;
-            transition: all 0.3s ease;
-            font-size: 1.2rem;
-        }
-
-        .social-icon:hover {
-            background: white;
-            color: #972ea1;
-            transform: translateY(-5px);
-        }
-
-        /* About Section */
-        .about-card {
-            padding: 30px;
-            border-radius: 15px;
-            background: white;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-            transition: all 0.3s ease;
-            height: 100%;
-            text-align: center;
-        }
-
-        .about-card:hover {
-            transform: translateY(-10px);
-        }
-
-        .about-icon {
-            width: 80px;
-            height: 80px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: var(--gradient);
-            color: white;
-            margin: 0 auto 25px;
-            font-size: 2rem;
-            position: relative;
-        }
-
-        .about-icon::after {
-            content: '';
-            position: absolute;
-            width: 100%;
-            height: 100%;
-            border-radius: 50%;
-            background: var(--gradient);
-            opacity: 0.3;
-            animation: pulse-border 2s infinite;
-        }
-
-        @keyframes pulse-border {
-            0% {
-                transform: scale(1);
-                opacity: 0.3;
-            }
-
-            100% {
-                transform: scale(1.5);
-                opacity: 0;
-            }
-        }
-
-        /* Projects Section */
-        .project-card {
-            border-radius: 15px;
-            overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-            margin: 15px;
-            background: white;
-            transition: all 0.3s ease;
-        }
-
-        .project-img {
-            position: relative;
-            overflow: hidden;
-        }
-
-        .project-img img {
-            transition: all 0.5s ease;
-        }
-
-        .project-card:hover .project-img img {
-            transform: scale(1.1);
-        }
-
-        .project-overlay {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(135deg, rgba(77, 19, 209, 0.9), rgba(254, 74, 87, 0.9));
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            opacity: 0;
-            transition: all 0.3s ease;
-        }
-
-        .project-card:hover .project-overlay {
-            opacity: 1;
-        }
-
-        .project-content {
-            padding: 25px;
-        }
-
-        .project-title {
-            font-size: 1.25rem;
-            font-weight: 600;
-            margin-bottom: 15px;
-        }
-
-        .project-tags {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap;
-            margin-bottom: 15px;
-        }
-
-        .project-tag {
-            padding: 5px 15px;
-            border-radius: 20px;
-            background: var(--light-color);
-            font-size: 0.85rem;
-            color: var(--primary-color);
-        }
-
-        /* Skills Section */
-        .skill-box {
-            background: white;
-            border-radius: 15px;
-            padding: 30px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-            margin-bottom: 30px;
-        }
-
-        .skill-title {
-            display: flex;
-            justify-content: space-between;
-            margin-bottom: 10px;
-            font-weight: 600;
-        }
-
-        .skill-progress {
-            height: 10px;
-            border-radius: 5px;
-            background: var(--light-color);
-            overflow: hidden;
-        }
-
-        .progress-bar {
-            height: 100%;
-            border-radius: 5px;
-            background: var(--gradient);
-            transition: width 1.5s ease;
-            position: relative;
-        }
-
-        .progress-bar::after {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
-            animation: progress-shine 2s infinite;
-        }
-
-        @keyframes progress-shine {
-            0% {
-                transform: translateX(-100%);
-            }
-
-            100% {
-                transform: translateX(100%);
-            }
-        }
-
-        /* Contact Section */
-        .contact-form {
-            background: white;
-            padding: 40px;
-            border-radius: 15px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-        }
-
-        .form-control {
-            height: 50px;
-            border-radius: 25px;
-            padding: 0 20px;
-            border: 2px solid transparent;
-            transition: all 0.3s ease;
-        }
-
-        .form-control:focus {
-            border-color: var(--primary-color);
-            box-shadow: none;
-        }
-
-        textarea.form-control {
-            height: 150px;
-            padding: 20px;
-        }
-
-        .submit-btn {
-            height: 50px;
-            border-radius: 25px;
-            background: var(--gradient);
-            border: none;
-            color: white;
-            font-weight: 600;
-            letter-spacing: 1px;
-            transition: all 0.3s ease;
-            text-transform: uppercase;
-        }
-
-        .submit-btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
-        }
-
-        /* Contact Info */
-        .contact-info {
-            background: var(--gradient);
-            padding: 40px;
-            border-radius: 15px;
-            height: 100%;
-            color: white;
-        }
-
-        .contact-info-item {
-            display: flex;
-            align-items: center;
-            margin-bottom: 30px;
-        }
-
-        .contact-info-icon {
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            background: rgba(255, 255, 255, 0.1);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-right: 20px;
-        }
-
-        /* Footer */
-        .footer {
-            background: var(--dark-color);
-            padding: 60px 0 30px;
-            color: white;
-            position: relative;
-        }
-
-        .footer::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: url('/api/placeholder/1920/1080') center/cover;
-            opacity: 0.1;
-        }
-
-        .footer-content {
-            position: relative;
-            z-index: 1;
-        }
-
-        .footer-title {
-            font-size: 1.5rem;
-            margin-bottom: 25px;
-            position: relative;
-            padding-bottom: 15px;
-        }
-
-        .footer-title::after {
-            content: '';
-            position: absolute;
-            width: 50px;
-            height: 3px;
-            background: var(--secondary-color);
-            bottom: 0;
-            left: 0;
-        }
-
-        .footer-links {
-            list-style: none;
-            padding: 0;
-        }
-
-        .footer-links li {
-            margin-bottom: 15px;
-        }
-
-        .footer-links a {
-            color: rgba(255, 255, 255, 0.8);
-            text-decoration: none;
-            transition: all 0.3s ease;
-        }
-
-        .footer-links a:hover {
-            color: var(--secondary-color);
-            padding-left: 10px;
-        }
-
-        .footer-bottom {
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            margin-top: 40px;
-            padding-top: 20px;
-            text-align: center;
-        }
-
-        /* Dark Mode */
-        .dark-mode {
-            background: var(--dark-color);
-            color: white;
-        }
-
-        .dark-mode .navbar.scrolled {
-            background: rgba(26, 26, 26, 0.95);
-        }
-
-        .dark-mode .about-card,
-        .dark-mode .project-card,
-        .dark-mode .contact-form,
-        .dark-mode .skill-box {
-            background: #2d2d2d;
-            color: white;
-        }
-
-        .dark-mode .form-control {
-            background: #2d2d2d;
-            color: white;
-            border-color: #444;
-        }
-
-        .dark-mode .project-tag {
-            background: #444;
-            color: white;
-        }
-
-        /* Responsive Design */
-        @media (max-width: 1200px) {
-            .hero-title {
-                font-size: 3.5rem;
-            }
-        }
-
-        @media (max-width: 992px) {
-            .navbar-nav {
-                background: var(--light-color);
-                padding: 20px;
-                border-radius: 10px;
-                margin-top: 15px;
-            }
-
-            .dark-mode .navbar-nav {
-                background: #2d2d2d;
-            }
-
-            .hero-title {
-                font-size: 3rem;
-            }
-
-            .section-padding {
-                padding: 80px 0;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .hero-title {
-                font-size: 2.5rem;
-            }
-
-            .hero-subtitle {
-                font-size: 1.2rem;
-            }
-
-            .section-title h2 {
-                font-size: 2rem;
-            }
-
-            .contact-info {
-                margin-top: 30px;
-            }
-
-            .project-card {
-                margin: 10px 0;
-            }
-        }
-
-        @media (max-width: 576px) {
-            .hero-buttons {
-                flex-direction: column;
-                gap: 15px;
-            }
-
-            .hero-btn {
-                width: 100%;
-            }
-
-            .contact-form {
-                padding: 20px;
-            }
-        }
-
-        /* Animations */
-        .animate-up {
-            animation: slideUp 1s ease forwards;
-        }
-
-        @keyframes slideUp {
-            from {
-                opacity: 0;
-                transform: translateY(50px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-    </style>
-    </head>
-
-    <body>
-
- 
-
-
-
-        <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
-            <div class="container">
-                <a class="navbar-brand" href="#home">JK</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#home">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#about">About</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#work-experience">Experience</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#projects">Projects</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#skills">Skills</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#contact">Contact</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-        
-
-
-
-  <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
-
-        <!-- Hero Section -->
-        <section id="home" class="hero d-flex align-items-center">
-            <div class="container">
-                <div class="hero-content" data-aos="fade-up">
-                    <h1 class="hero-title">JAYSHRI KALE</h1>
-                    <p class="hero-subtitle">Full Stack Developer | Laravel · React · Node.js</p>
-                    <div class="social-icons">
-                        <a
-                            href="https://www.linkedin.com/in/jayshri-kale-122871216/"
-                            class="social-icon" target="_blank">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                        <a href="https://github.com/jayashrikale1"
-                            class="social-icon" target="_blank">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a
-                            href="https://www.instagram.com/its_jayu6151/profilecard/?igsh=ZGxzaWhxaTA5MW9q"
-                            class="social-icon" target="_blank">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a href="https://wa.me/917499714657" class="social-icon"
-                            target="_blank">
-                            <i class="fab fa-whatsapp"></i>
-                        </a>
-                    </div>
-                    <div class="hero-buttons">
-                        <a href="#work-experience"
-                            class="btn hero-btn hero-btn-primary">Work
-                            Experience</a>
-                        <a href="#projects"
-                            class="btn hero-btn hero-btn-outline">My Work</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <style>
-    /* Hero Section Styles */
-.hero {
-    position: relative;
-    height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    /* background: linear-gradient(to bottom, #8725a8, #e5597e); */
-
-    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-
-    overflow: hidden;
-    perspective: 1500px;
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jayshri Kale – Full Stack Developer (Laravel · React · Node.js)</title>
+<meta name="description" content="Jayshri Kale – Full Stack Developer in Pune with 3+ years building Laravel, React and Node.js SaaS platforms, REST APIs and AI automation.">
+<meta property="og:title" content="Jayshri Kale – Full Stack Developer">
+<meta property="og:description" content="Laravel · React · Node.js · SaaS platforms, REST APIs and AI automation.">
+<meta property="og:image" content="assets/profile.jpg">
+<link rel="icon" href="assets/profile.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff;--bg-soft:#f6f7fb;--card:#ffffff;--text:#0f172a;--muted:#5b6475;--line:#e6e8ef;
+  --brand:#4f46e5;--brand-2:#7c3aed;--brand-soft:#eef2ff;--ok:#059669;
+  --shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px rgba(15,23,42,.06);
+  --radius:16px;
 }
-
-.hero-content {
-    text-align: center;
-    color: #fff;
-    transform: rotateY(0deg);
-    animation: float 2s ease-in-out infinite alternate;
+[data-theme="dark"]{
+  --bg:#0b0d14;--bg-soft:#11141d;--card:#151926;--text:#e8eaf2;--muted:#9aa3b5;--line:#232838;
+  --brand:#818cf8;--brand-2:#a78bfa;--brand-soft:#1c2140;--shadow:0 8px 24px rgba(0,0,0,.35);
 }
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+.hero .container>*,.grid>*,.about-grid>*,.skills>*,.two>*,.certs>*,.contact-grid>*,.stats>*,.featured>*{min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;transition:background .2s,color .2s}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{width:min(1120px,92%);margin:0 auto}
+section{padding:88px 0}
+.alt{background:var(--bg-soft)}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);margin-bottom:10px}
+h2.title{font-size:clamp(1.7rem,3vw,2.3rem);font-weight:800;letter-spacing:-.02em;margin-bottom:12px}
+.lead{color:var(--muted);max-width:640px;font-size:1.05rem}
+.head{margin-bottom:44px}
 
-.hero-title {
-    font-size: 4rem;
-    font-weight: bold;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    animation: bounce 1.5s ease-in-out infinite alternate;
+/* Nav */
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .container{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:-.02em}
+.logo span{color:var(--brand)}
+.links{display:flex;gap:26px;align-items:center}
+.links a{font-size:.92rem;font-weight:500;color:var(--muted);transition:color .15s}
+.links a:hover,.links a.active{color:var(--text)}
+.icon-btn{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);display:grid;place-items:center;cursor:pointer;font-size:.95rem}
+.menu-btn{display:none}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(79,70,229,.25)}
+.btn-ghost{border-color:var(--line);background:var(--card);color:var(--text)}
+
+/* Hero */
+.hero{padding:80px 0 72px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-40% -10% auto auto;width:620px;height:620px;background:radial-gradient(circle,rgba(124,58,237,.16),transparent 65%);pointer-events:none}
+.hero .container{display:grid;grid-template-columns:1.35fr .9fr;gap:56px;align-items:center}
+.badge-open{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;font-weight:600;color:var(--ok);background:color-mix(in srgb,var(--ok) 10%,transparent);padding:6px 12px;border-radius:999px;margin-bottom:20px}
+.badge-open i{font-size:.55rem}
+.hero h1{font-size:clamp(2.3rem,5vw,3.6rem);line-height:1.08;font-weight:800;letter-spacing:-.03em;margin-bottom:16px}
+.hero h1 .grad{background:linear-gradient(135deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .role{font-size:1.2rem;font-weight:600;margin-bottom:14px}
+.hero p.sub{color:var(--muted);font-size:1.05rem;max-width:560px;margin-bottom:28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.socials{display:flex;gap:10px}
+.socials a{width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;color:var(--muted);transition:all .15s}
+.socials a:hover{color:#fff;background:var(--brand);border-color:var(--brand)}
+.photo-wrap{position:relative;justify-self:center}
+.photo-wrap img{width:320px;height:340px;object-fit:cover;border-radius:24px;box-shadow:var(--shadow);border:6px solid var(--card)}
+.photo-wrap .chip{position:absolute;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:12px;padding:10px 14px;font-size:.85rem;font-weight:600;display:flex;align-items:center;gap:8px}
+.photo-wrap .chip i{color:var(--brand)}
+.chip.c1{left:-40px;top:40px}.chip.c2{right:-30px;bottom:50px}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-align:center}
+.stat b{display:block;font-size:1.8rem;font-weight:800;letter-spacing:-.02em}
+.stat span{color:var(--muted);font-size:.88rem}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--brand) 40%,var(--line))}
+.ic{width:46px;height:46px;border-radius:12px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:1.15rem;margin-bottom:16px}
+.card h3{font-size:1.05rem;font-weight:700;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.93rem}
+
+/* Experience */
+.timeline{position:relative;padding-left:28px}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.job{position:relative;margin-bottom:22px}
+.job::before{content:"";position:absolute;left:-28px;top:26px;width:16px;height:16px;border-radius:50%;background:var(--card);border:4px solid var(--brand)}
+.job .top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.job h3{font-size:1.1rem}
+.job .co{color:var(--brand);font-weight:600;font-size:.95rem}
+.job .when{font-size:.85rem;color:var(--muted);font-weight:500;white-space:nowrap}
+.job ul{margin:12px 0 0 18px;color:var(--muted);font-size:.93rem}
+.job li{margin-bottom:4px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tag{font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--brand-soft);color:var(--brand)}
+
+/* Featured */
+.featured{display:grid;grid-template-columns:1.2fr 1fr;gap:0;overflow:hidden;padding:0;margin-bottom:28px}
+.featured .info{padding:34px}
+.featured .visual{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;padding:34px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.featured .visual .row{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:12px 14px;font-size:.92rem}
+.pill{display:inline-block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:4px 10px;border-radius:999px;background:color-mix(in srgb,var(--ok) 12%,transparent);color:var(--ok);margin-bottom:12px}
+.featured h3{font-size:1.5rem;margin-bottom:10px;letter-spacing:-.02em}
+.featured ul{margin:14px 0 20px 18px;color:var(--muted);font-size:.95rem}
+.featured li{margin-bottom:6px}
+
+/* Projects */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.filters button{border:1px solid var(--line);background:var(--card);color:var(--muted);padding:8px 16px;border-radius:999px;font:600 .88rem Inter,sans-serif;cursor:pointer}
+.filters button.on{background:var(--text);color:var(--bg);border-color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.proj{display:flex;flex-direction:column}
+.proj .cat{font-size:.75rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+.proj p{flex:1}
+.proj .live{margin-top:14px;font-weight:600;font-size:.9rem;color:var(--brand);display:inline-flex;gap:6px;align-items:center}
+.proj.hide{display:none}
+
+/* Skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.skills .tags{margin-top:6px}
+.skills .tag{background:var(--bg-soft);color:var(--text);border:1px solid var(--line)}
+
+/* Education + certs */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.edu .when{font-size:.85rem;color:var(--muted);font-weight:500}
+.edu h3{margin:6px 0 4px}
+.status{display:inline-block;margin-top:10px;font-size:.78rem;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--brand-soft);color:var(--brand)}
+.certs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:18px}
+.certs .card h3{font-size:.98rem}
+.certs a{color:var(--brand);font-weight:600;font-size:.88rem;display:inline-block;margin-top:10px}
+
+/* Resume CTA */
+.resume-cta{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-radius:24px;padding:44px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.resume-cta h2{font-size:1.7rem;letter-spacing:-.02em;margin-bottom:6px}
+.resume-cta p{opacity:.9}
+.resume-cta .btn-light{background:#fff;color:#312e81}
+.resume-cta .btn-outline{border-color:rgba(255,255,255,.5);color:#fff}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:22px}
+.ci{display:flex;gap:14px;align-items:center;margin-bottom:18px}
+.ci .ic{margin:0}
+.ci small{display:block;color:var(--muted);font-size:.8rem}
+.ci a,.ci span{font-weight:600}
+form label{display:block;font-size:.85rem;font-weight:600;margin:0 0 6px}
+form input,form textarea{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;margin-bottom:14px}
+form input:focus,form textarea:focus{outline:2px solid color-mix(in srgb,var(--brand) 40%,transparent);border-color:var(--brand)}
+#status{display:none;margin-top:12px;padding:10px 14px;border-radius:10px;font-size:.9rem}
+#status.ok{display:block;background:color-mix(in srgb,var(--ok) 12%,transparent);color:var(--ok)}
+#status.err{display:block;background:rgba(220,38,38,.1);color:#dc2626}
+
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
+footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (max-width:960px){
+  .hero .container,.featured,.contact-grid,.two{grid-template-columns:1fr}
+  .photo-wrap{order:-1}.photo-wrap img{width:240px;height:256px}
+  .chip.c1{left:-20px}.chip.c2{right:-20px}
+  .about-grid,.grid,.skills,.certs{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr 1fr}
 }
-
-.hero-subtitle {
-    font-size: 1.5rem;
-    margin-top: 1rem;
-    font-weight: 300;
-    animation: fadeIn 3s ease-in-out infinite alternate;
+@media (max-width:720px){
+  .links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
+  .links.open{display:flex}
+  .links a{padding:12px 4%;width:100%}
+  .menu-btn{display:grid}
+  .about-grid,.grid,.skills,.certs{grid-template-columns:1fr}
+  section{padding:64px 0}
+  .resume-cta{padding:30px}
 }
-
-.social-icons {
-    margin-top: 2rem;
-}
-
-.social-icon {
-    margin: 0 15px;
-    font-size: 2rem;
-    transition: transform 0.3s ease;
-}
-
-.social-icon:hover {
-    transform: scale(1.2) rotate(15deg);
-}
-
-.hero-buttons {
-    margin-top: 2rem;
-}
-
-.hero-btn {
-    padding: 12px 30px;
-    margin: 10px;
-    font-size: 1.2rem;
-    text-transform: uppercase;
-    transition: transform 0.3s ease;
-}
-
-.hero-btn-primary {
-    background-color: #3498db;
-    color: #fff;
-    border: none;
-}
-
-.hero-btn-outline {
-    background-color: transparent;
-    color: #fff;
-    border: 2px solid #fff;
-}
-
-.hero-btn:hover {
-    transform: translateY(-5px);
-}
-
-@keyframes bounce {
-    0% {
-        transform: translateY(0);
-    }
-    50% {
-        transform: translateY(-20px);
-    }
-    100% {
-        transform: translateY(0);
-    }
-}
-
-@keyframes fadeIn {
-    0% {
-        opacity: 0;
-    }
-    100% {
-        opacity: 1;
-    }
-}
-
-@keyframes float {
-    0% {
-        transform: translateY(-20px) rotateX(0deg) rotateY(0deg);
-    }
-    50% {
-        transform: translateY(20px) rotateX(5deg) rotateY(10deg);
-    }
-    100% {
-        transform: translateY(-20px) rotateX(0deg) rotateY(0deg);
-    }
-}
-
-    </style>
-
-        <!-- About Section -->
-        <section id="about" class="section-padding">
-            <div class="container">
-                <div class="section-title" data-aos="fade-up">
-                    <h2 class="gradient-text">About Me</h2>
-                    <p class="subtitle">Full Stack Developer with 3+ years
-                        of experience building secure, scalable web applications,
-                        SaaS platforms, REST APIs and mobile apps for healthcare, HR,
-                        logistics, billing and e-commerce</p>
-                </div>
-                <div class="row">
-                    <div class="col-lg-3 col-md-6" data-aos="fade-up"
-                        data-aos-delay="100">
-                        <div class="about-card">
-                            <div class="about-icon">
-                                <i class="fas fa-server pulse"></i>
-                            </div>
-                            <h3>Backend Development</h3>
-                            <p>Specialized in PHP and Laravel (8, 11, 12),
-                                building scalable backends with Eloquent ORM,
-                                queues, Sanctum/Passport authentication and
-                                role-based access control.</p>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6" data-aos="fade-up"
-                        data-aos-delay="200">
-                        <div class="about-card">
-                            <div class="about-icon">
-                                <i class="fas fa-laptop-code pulse"></i>
-                            </div>
-                            <h3>Frontend Development</h3>
-                            <p>Building responsive web and mobile interfaces with React,
-                                Tailwind CSS, Bootstrap,
-                                Blade, plus basic Flutter, that are fast and easy to use.</p>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6" data-aos="fade-up"
-                        data-aos-delay="300">
-                        <div class="about-card">
-                            <div class="about-icon">
-                                <i class="fas fa-database pulse"></i>
-                            </div>
-                            <h3>Database & Architecture</h3>
-                            <p>Expert in MySQL database design and optimization,
-                                implementing MVC architecture patterns for
-                                maintainable and scalable applications.</p>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6" data-aos="fade-up"
-                        data-aos-delay="400">
-                        <div class="about-card">
-                            <div class="about-icon">
-                                <i class="fas fa-cloud pulse"></i>
-                            </div>
-                            <h3>APIs & Integrations</h3>
-                            <p>Designing REST APIs for mobile apps and dashboards,
-                                and integrating Razorpay, Stripe, Firebase, Twilio,
-                                WhatsApp and AWS S3.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <style>
-                .section-padding {
-                    padding: 100px 0;
-                    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
-                }
-                
-                .section-title {
-                    text-align: center;
-                    margin-bottom: 60px;
-                }
-                
-                .gradient-text {
-                    font-size: 42px;
-                    font-weight: 800;
-                    background: linear-gradient(45deg, #007bff, #00e1ff);
-                    -webkit-background-clip: text;
-                    -webkit-text-fill-color: transparent;
-                    margin-bottom: 20px;
-                }
-                
-                .subtitle {
-                    font-size: 18px;
-                    color: #6c757d;
-                    max-width: 800px;
-                    margin: 0 auto;
-                    line-height: 1.6;
-                }
-                
-                .about-card {
-                    background: #ffffff;
-                    padding: 35px 25px;
-                    border-radius: 15px;
-                    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-                    transition: all 0.4s ease;
-                    margin-bottom: 30px;
-                    text-align: center;
-                    height: 100%;
-                    border: 1px solid rgba(0, 123, 255, 0.1);
-                    position: relative;
-                    overflow: hidden;
-                }
-                
-                .about-card::before {
-                    content: '';
-                    position: absolute;
-                    top: 0;
-                    left: 0;
-                    width: 100%;
-                    height: 100%;
-                    background: linear-gradient(45deg, rgba(0, 123, 255, 0.05), rgba(0, 225, 255, 0.05));
-                    transform: scaleX(0);
-                    transform-origin: right;
-                    transition: transform 0.5s ease;
-                    z-index: 0;
-                }
-                
-                .about-card:hover {
-                    transform: translateY(-10px);
-                    box-shadow: 0 15px 35px rgba(0, 123, 255, 0.1);
-                }
-                
-                .about-card:hover::before {
-                    transform: scaleX(1);
-                    transform-origin: left;
-                }
-                
-                .about-icon {
-                    font-size: 48px;
-                    color: #ffffff;
-                    margin-bottom: 25px;
-                    position: relative;
-                    z-index: 1;
-                }
-                
-                .pulse {
-                    animation: pulse 2s infinite;
-                }
-                
-                @keyframes pulse {
-                    0% {
-                        transform: scale(1);
-                    }
-                    50% {
-                        transform: scale(1.1);
-                    }
-                    100% {
-                        transform: scale(1);
-                    }
-                }
-                
-                .about-card h3 {
-                    font-size: 24px;
-                    margin-bottom: 20px;
-                    font-weight: 700;
-                    color: #2c3e50;
-                    position: relative;
-                    z-index: 1;
-                }
-                
-                .about-card p {
-                    color: #6c757d;
-                    line-height: 1.8;
-                    font-size: 16px;
-                    position: relative;
-                    z-index: 1;
-                }
-                
-                @media (max-width: 768px) {
-                    .section-padding {
-                        padding: 60px 0;
-                    }
-                    
-                    .gradient-text {
-                        font-size: 32px;
-                    }
-                    
-                    .about-card {
-                        padding: 25px 20px;
-                    }
-                }
-            </style>
-        </section>
-
-
-
-        
-        <section id="work-experience" class="work-experience-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Professional Journey</h2>
-                    <div class="title-underline"></div>
-
-                    <p>Full Stack Developer with 3+ years of experience
-                        building web applications, SaaS platforms, REST APIs and mobile apps</p>
-                </div>
-
-                <div class="experience-grid">
-                    <!-- Dreamz Software Solutions Pvt Ltd Experience -->
-                    <div class="experience-card">
-                        <div class="card-header">
-                            <div class="company-info">
-                                <h3>Dreamz Software Solutions Pvt Ltd</h3>
-                                <span class="duration">Mar 2026 - Present</span>
-                            </div>
-                            <div class="position">Full Stack Developer</div>
-                        </div>
-                        <div class="card-body">
-                            <p>Building and maintaining production Laravel applications for healthcare, HR and logistics clients, including SaaS platforms and mobile app backends.</p>
-                            <div class="tech-stack">
-                                <span>Laravel 12</span>
-                                <span>React</span>
-                                <span>Tailwind CSS</span>
-                                <span>Sanctum</span>
-                                <span>Passport</span>
-                                <span>MySQL</span>
-                            </div>
-                            <ul class="experience-highlights">
-                                <li>
-                                    <i class="fas fa-check-circle"></i>
-                                    Develop and maintain 5+ production Laravel applications (Laravel 8, 11, 12)
-                                </li>
-                                <li>
-                                    <i class="fas fa-check-circle"></i>
-                                    Built REST APIs for Android/iOS apps with OTP login via WhatsApp and SMS fallback
-                                </li>
-                                <li>
-                                    <i class="fas fa-check-circle"></i>
-                                    Developed a multi-tenant HRMS SaaS with React, Tailwind CSS and role-based access control
-                                </li>
-                                <li>
-                                    <i class="fas fa-check-circle"></i>
-                                    Designed 26 secure, rate-limited BI APIs for fleet and tyre analytics dashboards
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    <!-- Vedh India Experience -->
-                    <div class="experience-card">
-                        <div class="card-header">
-                            <div class="company-info">
-                                <h3>Vedh India</h3>
-                                <span class="duration">Feb 2025 - Feb 2026</span>
-                            </div>
-                            <div class="position">Full Stack Developer</div>
-                        </div>
-                        <div class="card-body">
-                            <p>Developed scalable Laravel applications following MVC and modular architecture, and deployed them on AWS.</p>
-                            <div class="tech-stack">
-                                <span>PHP</span>
-                                <span>Laravel</span>
-                                <span>Sanctum</span>
-                                <span>MySQL</span>
-                                <span>AWS</span>
-                                <span>Docker</span>
-                                <span>CI/CD</span>
-                            </div>
-                            <ul class="experience-highlights">
-                                <li>
-                                    <i class="fas fa-check-circle"></i>
-                                    Designed and optimized RESTful APIs using API Resources and Eloquent ORM
-                                </li>
-                                <li>
-                                    <i class="fas fa-check-circle"></i>
-                                    Implemented authentication and authorization using Laravel Sanctum
-                                </li>
-                                <li>
-                                    <i class="fas fa-check-circle"></i>
-                                    Optimized MySQL schemas with migrations, indexing and query optimization
-                                </li>
-                                <li>
-                                    <i class="fas fa-check-circle"></i>
-                                    Deployed applications on AWS using Docker and CI/CD pipelines
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    <!-- SwaPra Technologies Experience -->
-                    <div class="experience-card">
-                        <div class="card-header">
-                            <div class="company-info">
-                                <h3>SwaPra Technologies</h3>
-                                <span class="duration">Sep 2023 - Jan 2025</span>
-                            </div>
-                            <div class="position">Full Stack Developer</div>
-                        </div>
-                        <div class="card-body">
-                            <p>Built custom Laravel applications with a focus on performance, security and clean code.</p>
-                            <div class="tech-stack">
-                                <span>PHP</span>
-                                <span>Laravel</span>
-                                <span>MySQL</span>
-                                <span>Razorpay</span>
-                                <span>Queues</span>
-                                <span>Git</span>
-                            </div>
-                            <ul class="experience-highlights">
-                                <li>
-                                    <i class="fas fa-check-circle"></i>
-                                    Developed admin dashboards and authentication workflows
-                                </li>
-                                <li>
-                                    <i class="fas fa-check-circle"></i>
-                                    Integrated Razorpay payment gateway
-                                </li>
-                                <li>
-                                    <i class="fas fa-check-circle"></i>
-                                    Implemented queues, background jobs and email notifications
-                                </li>
-                                <li>
-                                    <i class="fas fa-check-circle"></i>
-                                    Collaborated using Git-based workflows and CI/CD processes
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    <!-- Orange ITech Experience -->
-                    <div class="experience-card">
-                        <div class="card-header">
-                            <div class="company-info">
-                                <h3>Orange ITech</h3>
-                                <span class="duration">Jan 2023 - Jun 2023</span>
-                            </div>
-                            <div class="position">Web Developer Intern</div>
-                        </div>
-                        <div class="card-body">
-                            <p>Gained hands-on experience building PHP web applications with MySQL databases.</p>
-                            <div class="tech-stack">
-                                <span>PHP</span>
-                                <span>MySQL</span>
-                                <span>HTML5</span>
-                                <span>CSS3</span>
-                                <span>JavaScript</span>
-                                <span>Bootstrap</span>
-                            </div>
-                            <ul class="experience-highlights">
-                                <li>
-                                    <i class="fas fa-check-circle"></i>
-                                    Developed PHP web applications integrated with MySQL databases
-                                </li>
-                                <li>
-                                    <i class="fas fa-check-circle"></i>
-                                    Built responsive user interfaces using HTML, CSS, JavaScript and Bootstrap
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <style>
-            /* Reset and Base Styles */
-            * {
-                margin: 0;
-                padding: 0;
-                box-sizing: border-box;
-            }
-            .tech-stack {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin: 20px 0;
-        }
-
-        .tech-stack span {
-            background: rgba(37, 117, 252, 0.1);
-            color: #2575fc;
-            padding: 6px 12px;
-            border-radius: 20px;
-            font-size: 0.9rem;
-            font-weight: 500;
-        }
-
-            .work-experience-section {
-                font-family: 'Arial', sans-serif;
-                background-color: #f4f7f6;
-                padding: 80px 0;
-            }
-        
-            .container {
-                max-width: 1200px;
-                margin: 0 auto;
-                padding: 0 15px;
-            }
-        
-            .section-header {
-                text-align: center;
-                margin-bottom: 50px;
-            }
-        
-            .section-header h2 {
-                font-size: 2.5rem;
-                color: #2c3e50;
-                margin-bottom: 15px;
-                position: relative;
-                display: inline-block;
-            }
-        
-            .section-header h2::after {
-                content: '';
-                position: absolute;
-                bottom: -10px;
-                left: 0;
-                width: 70px;
-                height: 4px;
-                background: linear-gradient(to right, #6a11cb 0%, #2575fc 100%);
-                margin-left: 136px;
-
-            }
-        
-            .section-header p {
-                color: #6c757d;
-                max-width: 700px;
-                margin: 0 auto;
-                font-size: 1.1rem;
-            }
-        
-            .experience-grid {
-                display: grid;
-                grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
-                gap: 30px;
-            }
-        
-            .experience-card {
-                background: white;
-                border-radius: 15px;
-                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-                overflow: hidden;
-                transition: transform 0.3s ease, box-shadow 0.3s ease;
-            }
-        
-            .experience-card:hover {
-                transform: translateY(-10px);
-                box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
-            }
-        
-            .card-header {
-                background: linear-gradient(to right, #6a11cb 0%, #2575fc 100%);
-                color: white;
-                padding: 20px;
-                display: flex;
-                justify-content: space-between;
-                align-items: center;
-            }
-        
-            .company-info h3 {
-                font-size: 1.4rem;
-                margin-bottom: 5px;
-            }
-        
-            .duration {
-                font-size: 0.9rem;
-                opacity: 0.8;
-            }
-        
-            .position {
-                font-size: 1rem;
-                font-weight: bold;
-            }
-        
-            .card-body {
-                padding: 25px;
-            }
-        
-            .card-body p {
-                color: #555;
-                margin-bottom: 20px;
-            }
-        
-            .experience-highlights {
-                list-style: none;
-            }
-        
-            .experience-highlights li {
-                display: flex;
-                align-items: center;
-                margin-bottom: 12px;
-                color: #333;
-            }
-        
-            .experience-highlights li i {
-                color: #2575fc;
-                margin-right: 15px;
-                font-size: 0.8rem;
-            }
-        
-            @media (max-width: 768px) {
-                .experience-grid {
-                    grid-template-columns: 1fr;
-                }
-            }
-        </style>
-
-            <!-- Projects Section -->
-            <section id="projects" class="section-padding bg-light">
-                <div class="container">
-                    <!-- Section Title -->
-                    <div class="section-title text-center" data-aos="fade-up">
-                        <h2>My Projects</h2>
-                        <p>Production systems I have built across healthcare, HR SaaS,
-                            logistics, billing, AI automation and mobile apps.</p>
-                    </div>
-
-                    <!-- Projects Carousel -->
-                    <div class="owl-carousel project-carousel owl-theme">
-                        <!-- Project: Job Finder (personal SaaS, live) -->
-                        <div class="item" data-aos="fade-up">
-                            <div class="project-card card-3d-hover">
-                                <div class="project-img project-img-icon position-relative">
-                                    <i class="fas fa-search-dollar"></i>
-                                </div>
-                                <div class="project-content text-center">
-                                    <h4 class="project-title">Job Finder – AI Job Search &amp; Auto-Apply SaaS</h4>
-                                    <div class="project-tags">
-                                        <span class="badge bg-primary">Node.js</span>
-                                        <span class="badge bg-success">React</span>
-                                        <span class="badge bg-info">MySQL</span>
-                                        <span class="badge bg-warning">GitHub Actions</span>
-                                        <span class="badge bg-primary">Gemini AI</span>
-                                    </div>
-                                    <p class="mt-2">My live multi-user SaaS: collects jobs from 10+ sources and 60 company career boards, scores them against each resume, auto-applies by email with tailored resumes, finds HR contacts, sends follow-ups and tracks HR reply rate.</p>
-                                    <a href="https://job-finder-client-quf8.onrender.com" target="_blank" rel="noopener" class="btn btn-sm btn-outline-primary rounded-pill mt-2"><i class="fas fa-external-link-alt me-1"></i>Live app</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Project: HRMS - Multi-Tenant HR SaaS -->
-                        <div class="item" data-aos="fade-up" data-aos-delay="0">
-                            <div class="project-card card-3d-hover">
-                                <div class="project-img project-img-icon position-relative">
-                                    <i class="fas fa-users-cog"></i>
-                                </div>
-                                <div class="project-content text-center">
-                                    <h4 class="project-title">HRMS - Multi-Tenant HR SaaS</h4>
-                                    <div class="project-tags">
-                                        <span class="badge bg-primary">Laravel 12</span>
-                                        <span class="badge bg-success">React</span>
-                                        <span class="badge bg-info">Tailwind CSS</span>
-                                        <span class="badge bg-warning">MySQL</span>
-                                    </div>
-                                    <p class="mt-2">Recruitment, onboarding, payroll, leave, attendance, assets and performance modules with biometric attendance and auto-generated HR letters.</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="item" data-aos="fade-up">
-                            <div class="project-card card-3d-hover">
-                                <div class="project-img project-img-icon position-relative">
-                                    <i class="fas fa-file-invoice"></i>
-                                </div>
-                                <div class="project-content text-center">
-                                    <h4 class="project-title">GST Billing &amp; Invoicing Platform</h4>
-                                    <div class="project-tags">
-                                        <span class="badge bg-primary">Laravel 12</span>
-                                        <span class="badge bg-success">Flutter</span>
-                                        <span class="badge bg-info">REST API</span>
-                                        <span class="badge bg-warning">OpenAPI</span>
-                                    </div>
-                                    <p class="mt-2">GST invoices, quotations, credit notes, payments, expenses and stock with PDF templates, email/WhatsApp delivery, GST and P&amp;L reports, plus a Flutter mobile app.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="item" data-aos="fade-up">
-                            <div class="project-card card-3d-hover">
-                                <div class="project-img project-img-icon position-relative">
-                                    <i class="fab fa-whatsapp"></i>
-                                </div>
-                                <div class="project-content text-center">
-                                    <h4 class="project-title">WhatsApp AI Report Assistant</h4>
-                                    <div class="project-tags">
-                                        <span class="badge bg-primary">Laravel 12</span>
-                                        <span class="badge bg-success">WhatsApp Cloud API</span>
-                                        <span class="badge bg-info">REST APIs</span>
-                                    </div>
-                                    <p class="mt-2">WhatsApp bot that lets managers ask for HR and fleet reports in chat, pulling data from HRMS and Fleet BI APIs with read-only tokens.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="item" data-aos="fade-up">
-                            <div class="project-card card-3d-hover">
-                                <div class="project-img project-img-icon position-relative">
-                                    <i class="fas fa-file-pdf"></i>
-                                </div>
-                                <div class="project-content text-center">
-                                    <h4 class="project-title">AI PDF Statement &amp; Invoice Parser</h4>
-                                    <div class="project-tags">
-                                        <span class="badge bg-primary">Laravel 13</span>
-                                        <span class="badge bg-success">OCR</span>
-                                        <span class="badge bg-info">Ollama AI</span>
-                                        <span class="badge bg-warning">Queues</span>
-                                    </div>
-                                    <p class="mt-2">Reads bank statements and invoices from text and scanned PDFs using rule parsers, OCR and a local AI fallback checked by balance and arithmetic validation.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="item" data-aos="fade-up">
-                            <div class="project-card card-3d-hover">
-                                <div class="project-img project-img-icon position-relative">
-                                    <i class="fas fa-mobile-alt"></i>
-                                </div>
-                                <div class="project-content text-center">
-                                    <h4 class="project-title">Field Reporting Mobile App (NGO)</h4>
-                                    <div class="project-tags">
-                                        <span class="badge bg-primary">Flutter</span>
-                                        <span class="badge bg-success">Riverpod</span>
-                                        <span class="badge bg-info">Laravel API</span>
-                                    </div>
-                                    <p class="mt-2">Android app for field staff with dynamic forms, offline drafts, GPS location and photo uploads, managed from a Laravel admin panel.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Project: Doctor Appointment & Therapy Booking -->
-                        <div class="item" data-aos="fade-up" data-aos-delay="100">
-                            <div class="project-card card-3d-hover">
-                                <div class="project-img project-img-icon position-relative">
-                                    <i class="fas fa-user-md"></i>
-                                </div>
-                                <div class="project-content text-center">
-                                    <h4 class="project-title">Doctor Appointment & Therapy Booking</h4>
-                                    <div class="project-tags">
-                                        <span class="badge bg-primary">Laravel 12</span>
-                                        <span class="badge bg-success">Sanctum</span>
-                                        <span class="badge bg-info">Razorpay</span>
-                                        <span class="badge bg-warning">REST API</span>
-                                    </div>
-                                    <p class="mt-2">Multi-hospital booking platform with mobile APIs, WhatsApp OTP login, doctor slots, leave blocking and Razorpay payments.</p>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Project: Fleet & Logistics Management -->
-                        <div class="item" data-aos="fade-up" data-aos-delay="200">
-                            <div class="project-card card-3d-hover">
-                                <div class="project-img project-img-icon position-relative">
-                                    <i class="fas fa-truck"></i>
-                                </div>
-                                <div class="project-content text-center">
-                                    <h4 class="project-title">Fleet & Logistics Management</h4>
-                                    <div class="project-tags">
-                                        <span class="badge bg-primary">Laravel 8</span>
-                                        <span class="badge bg-success">Passport</span>
-                                        <span class="badge bg-info">Firebase</span>
-                                        <span class="badge bg-warning">MySQL</span>
-                                    </div>
-                                    <p class="mt-2">Vehicles, drivers, trips, fuel, maintenance and tyre lifecycle tracking, plus 26 secure BI APIs for analytics dashboards.</p>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Project: Diagnostic Centre Management SaaS -->
-                        <div class="item" data-aos="fade-up" data-aos-delay="300">
-                            <div class="project-card card-3d-hover">
-                                <div class="project-img project-img-icon position-relative">
-                                    <i class="fas fa-hospital"></i>
-                                </div>
-                                <div class="project-content text-center">
-                                    <h4 class="project-title">Diagnostic Centre Management SaaS</h4>
-                                    <div class="project-tags">
-                                        <span class="badge bg-primary">Laravel 11</span>
-                                        <span class="badge bg-success">Sanctum</span>
-                                        <span class="badge bg-info">Spatie</span>
-                                        <span class="badge bg-warning">Razorpay</span>
-                                    </div>
-                                    <p class="mt-2">Multi-branch SaaS with subscriptions, staff attendance, payroll, inventory, teleradiology and PCPNDT compliance records.</p>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Project 1: Pharmalife Academy -->
-                        <div class="item" data-aos="fade-up">
-                            <div class="project-card card-3d-hover">
-                                <div class="project-img position-relative">
-                                    <img src="assets/img/pharma.jpeg"
-                                        alt="Pharmalife Academy"
-                                        class="img-fluid">
-                                    <div
-                                        class="project-overlay position-absolute d-flex justify-content-center align-items-center">
-                                        <div class="d-flex gap-3">
-                                            <a
-                                                href="https://www.pharmalifeacademy.com/"
-                                                target="_blank"
-                                                class="btn btn-light rounded-circle"
-                                                title="View Live">
-                                                <i class="fas fa-link"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="project-content text-center">
-                                    <h4 class="project-title">Pharmalife
-                                        Academy</h4>
-                                    <div class="project-tags">
-                                        <span
-                                            class="badge bg-primary">PHP</span>
-                                        <span
-                                            class="badge bg-success">MySQL</span>
-                                        <span
-                                            class="badge bg-info">Bootstrap</span>
-                                    </div>
-                                    <p class="mt-2">
-                                        Developed a scalable and user-friendly
-                                        online education platform equipped with
-                                        a
-                                        custom content management system (CMS).
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Project 2: Muurgighar E-commerce Platform -->
-                        <div class="item" data-aos="fade-up"
-                            data-aos-delay="100">
-                            <div class="project-card card-3d-hover">
-                                <div class="project-img position-relative">
-                                    <img src="assets/img/murgi.jpeg"
-                                        alt="Muurgighar E-commerce Platform"
-                                        class="img-fluid">
-                                    <div
-                                        class="project-overlay position-absolute d-flex justify-content-center align-items-center">
-                                        <div class="d-flex gap-3">
-                                            <a href="https://muurgighar.com/"
-                                                target="_blank"
-                                                class="btn btn-light rounded-circle"
-                                                title="View Live">
-                                                <i class="fas fa-link"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="project-content text-center">
-                                    <h4 class="project-title">Muurgighar
-                                        E-commerce
-                                        Platform</h4>
-                                    <div class="project-tags">
-                                        <span
-                                            class="badge bg-primary">Laravel</span>
-                                        <span
-                                            class="badge bg-success">MySQL</span>
-                                        <span class="badge bg-info">REST
-                                            API</span>
-                                    </div>
-                                    <p class="mt-2">
-                                        Built a comprehensive e-commerce
-                                        platform
-                                        with advanced content management
-                                        features
-                                        and dynamic product handling.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Project: Hotel Booking Platform -->
-                        <div class="item" data-aos="fade-up">
-                            <div class="project-card card-3d-hover">
-                                <div class="project-img project-img-icon position-relative">
-                                    <i class="fas fa-hotel"></i>
-                                </div>
-                                <div class="project-content text-center">
-                                    <h4 class="project-title">Hotel Booking Platform</h4>
-                                    <div class="project-tags">
-                                        <span class="badge bg-primary">Laravel</span>
-                                        <span class="badge bg-success">Razorpay</span>
-                                        <span class="badge bg-info">Queues</span>
-                                        <span class="badge bg-warning">REST API</span>
-                                    </div>
-                                    <p class="mt-2">Multi-role booking system (Admin, Vendor, Customer) with room availability APIs, real-time validation and Razorpay payments.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Project: Multi-Panel E-Commerce Platform -->
-                        <div class="item" data-aos="fade-up">
-                            <div class="project-card card-3d-hover">
-                                <div class="project-img project-img-icon position-relative">
-                                    <i class="fas fa-shopping-cart"></i>
-                                </div>
-                                <div class="project-content text-center">
-                                    <h4 class="project-title">Multi-Panel E-Commerce Platform</h4>
-                                    <div class="project-tags">
-                                        <span class="badge bg-primary">Laravel</span>
-                                        <span class="badge bg-success">JWT</span>
-                                        <span class="badge bg-info">Docker</span>
-                                        <span class="badge bg-warning">AWS</span>
-                                    </div>
-                                    <p class="mt-2">Admin, Dealer and Customer portals with JWT-secured APIs, analytics dashboards, DTDC shipment tracking and OTP alerts.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-            </section>
-
-            <!-- Add these CSS styles for advanced 3D animations -->
-            <style>
-    .card-3d-hover {
-        perspective: 1500px;
-        transition: transform 0.5s ease-in-out;
-    }
-
-    .project-card {
-        transform-style: preserve-3d;
-        transition: transform 0.5s ease, box-shadow 0.3s ease;
-        position: relative;
-        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
-        border-radius: 12px;
-    }
-
-    .project-card:hover {
-        transform: rotateY(15deg) rotateX(10deg);
-        box-shadow: 0 30px 60px rgba(0, 0, 0, 0.2);
-    }
-
-    .project-img {
-        border-radius: 12px;
-        overflow: hidden;
-        position: relative;
-    }
-
-    .project-img img {
-        transition: transform 0.5s ease;
-    }
-
-    .project-card:hover .project-img img {
-        transform: scale(1.1);
-    }
-
-    .project-overlay {
-        background: rgba(0, 0, 0, 0.5);
-        border-radius: 12px;
-        top: 0;
-        bottom: 0;
-        left: 0;
-        right: 0;
-        opacity: 0;
-        transition: opacity 0.3s ease;
-    }
-
-    .project-card:hover .project-overlay {
-        opacity: 1;
-    }
-
-    .project-content {
-        padding: 20px;
-        background-color: white;
-        border-radius: 12px;
-        transform: translateZ(40px);
-        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
-    }
-
-    .project-img-icon {
-        height: 220px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-    }
-
-    .project-img-icon i {
-        font-size: 5rem;
-        color: #fff;
-        transition: transform 0.5s ease;
-    }
-
-    .project-card:hover .project-img-icon i {
-        transform: scale(1.15);
-    }
-
-    /* Uniform project cards: same image height, equal card heights */
-    .project-carousel .owl-stage {
-        display: flex;
-    }
-
-    .project-carousel .owl-item {
-        display: flex;
-    }
-
-    .project-carousel .item {
-        display: flex;
-        width: 100%;
-    }
-
-    .project-carousel .project-card {
-        display: flex;
-        flex-direction: column;
-        width: 100%;
-        margin: 15px 5px 25px;
-    }
-
-    .project-carousel .project-card:hover {
-        transform: translateY(-8px);
-    }
-
-    .project-carousel .project-img,
-    .project-carousel .project-img-icon {
-        height: 200px;
-        flex-shrink: 0;
-        border-radius: 12px 12px 0 0;
-    }
-
-    .project-carousel .project-img img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        object-position: top;
-    }
-
-    .project-carousel .project-content {
-        flex: 1;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        transform: none;
-        box-shadow: none;
-        border-radius: 0 0 12px 12px;
-    }
-
-    .project-carousel .project-title {
-        min-height: 3rem;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        margin-bottom: 10px;
-    }
-
-    .project-carousel .project-tags {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 6px;
-        min-height: 30px;
-    }
-
-    .project-carousel .badge {
-        font-size: 12px;
-        margin: 0;
-        padding: 6px 10px;
-    }
-
-    .project-carousel .project-content p {
-        font-size: 0.95rem;
-        margin-bottom: 0;
-    }
-
-    .badge {
-        font-size: 14px;
-        margin: 5px;
-    }
 </style>
+</head>
+<body>
 
-            <!-- Ensure you have the necessary libraries -->
-            <script
-                src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-            <script>
-    AOS.init({
-        duration: 1000,
-        easing: 'ease-in-out',
-        once: true,
-    });
+<nav>
+  <div class="container">
+    <a href="#home" class="logo">Jayshri<span>.</span></a>
+    <div class="links" id="links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div style="display:flex;gap:8px">
+      <button class="icon-btn" id="theme" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+      <button class="icon-btn menu-btn" id="menu" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="container">
+    <div>
+      <span class="badge-open"><i class="fas fa-circle"></i> Open to new opportunities</span>
+      <h1>Hi, I'm <span class="grad">Jayshri Kale</span></h1>
+      <p class="role">Full Stack Developer · Laravel · React · Node.js</p>
+      <p class="sub">I build secure, scalable SaaS platforms, REST APIs and AI-powered automation for healthcare, HR, logistics and billing, with 3+ years of production experience in Pune.</p>
+      <div class="cta">
+        <a href="#projects" class="btn btn-primary"><i class="fas fa-briefcase"></i> View my work</a>
+        <a href="assets/pdf/Jayshri_Kale_Resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fas fa-download"></i> Download resume</a>
+      </div>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/jayshri-kale-122871216/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/jayashrikale1" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="mailto:jayshrikale459@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://wa.me/917499714657" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="photo-wrap">
+      <img src="assets/profile.jpg" alt="Jayshri Kale">
+      <div class="chip c1"><i class="fab fa-laravel"></i> Laravel 8 – 13</div>
+      <div class="chip c2"><i class="fas fa-robot"></i> AI &amp; Automation</div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="stats">
+      <div class="stat"><b>3+</b><span>Years experience</span></div>
+      <div class="stat"><b>10+</b><span>Production projects</span></div>
+      <div class="stat"><b>4</b><span>Companies</span></div>
+      <div class="stat"><b>1</b><span>Live SaaS product</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="about" class="alt">
+  <div class="container">
+    <div class="head reveal">
+      <span class="eyebrow">About me</span>
+      <h2 class="title">I turn business workflows into reliable software</h2>
+      <p class="lead">Full Stack Developer with 3+ years of experience building web applications, multi-tenant SaaS platforms, REST APIs for mobile apps and WhatsApp/AI automation. Currently pursuing an MCA while working full time.</p>
+    </div>
+    <div class="about-grid">
+      <div class="card reveal"><div class="ic"><i class="fas fa-server"></i></div><h3>Backend</h3><p>PHP and Laravel (8–13), Node.js and Express, queues, Sanctum/Passport auth and role-based access control.</p></div>
+      <div class="card reveal"><div class="ic"><i class="fab fa-react"></i></div><h3>Frontend</h3><p>Responsive interfaces with React, Tailwind CSS, Bootstrap and Blade that are fast and easy to use.</p></div>
+      <div class="card reveal"><div class="ic"><i class="fas fa-database"></i></div><h3>Data &amp; APIs</h3><p>MySQL design and optimization, REST APIs and OpenAPI docs, webhooks and BI endpoints for dashboards.</p></div>
+      <div class="card reveal"><div class="ic"><i class="fas fa-robot"></i></div><h3>AI &amp; Integrations</h3><p>Gemini/OpenAI, OCR and local AI, WhatsApp Cloud API, Razorpay, Stripe, Firebase and AWS S3.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="container">
+    <div class="head reveal">
+      <span class="eyebrow">Experience</span>
+      <h2 class="title">Professional journey</h2>
+    </div>
+    <div class="timeline">
+      <div class="job card reveal">
+        <div class="top"><div><h3>Full Stack Developer</h3><div class="co">Dreamz Software Solutions Pvt Ltd · Pune</div></div><span class="when">Mar 2026 – Present</span></div>
+        <ul>
+          <li>Develop and maintain 5+ production Laravel applications (Laravel 8, 11, 12) across healthcare, HR, logistics and billing.</li>
+          <li>Built REST APIs for Android/iOS apps with Sanctum and Passport, including OTP login via WhatsApp with SMS fallback.</li>
+          <li>Developed a multi-tenant HRMS SaaS with React, Tailwind CSS and RBAC.</li>
+          <li>Built a GST billing platform and a WhatsApp AI assistant that answers HR and fleet report queries.</li>
+          <li>Designed 26 secure, rate-limited BI APIs for fleet and tyre analytics dashboards.</li>
+        </ul>
+        <div class="tags"><span class="tag">Laravel 12</span><span class="tag">React</span><span class="tag">Tailwind CSS</span><span class="tag">Sanctum</span><span class="tag">Passport</span><span class="tag">MySQL</span></div>
+      </div>
+      <div class="job card reveal">
+        <div class="top"><div><h3>Full Stack Developer</h3><div class="co">Vedh India · Pune</div></div><span class="when">Feb 2025 – Feb 2026</span></div>
+        <ul>
+          <li>Developed scalable Laravel applications with MVC and modular architecture; designed REST APIs with API Resources.</li>
+          <li>Implemented Sanctum authentication and optimized MySQL schemas with indexing and query tuning.</li>
+          <li>Deployed applications on AWS using Docker and CI/CD pipelines.</li>
+        </ul>
+        <div class="tags"><span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">AWS</span><span class="tag">Docker</span><span class="tag">CI/CD</span></div>
+      </div>
+      <div class="job card reveal">
+        <div class="top"><div><h3>Full Stack Developer</h3><div class="co">SwaPra Technologies · Pune</div></div><span class="when">Sep 2023 – Jan 2025</span></div>
+        <ul>
+          <li>Built custom Laravel applications, admin dashboards, authentication workflows and Razorpay integrations.</li>
+          <li>Implemented queues, background jobs and email notifications with Git-based workflows.</li>
+        </ul>
+        <div class="tags"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">Razorpay</span><span class="tag">Queues</span></div>
+      </div>
+      <div class="job card reveal">
+        <div class="top"><div><h3>Web Developer Intern</h3><div class="co">Orange ITech · Pune</div></div><span class="when">Jan 2023 – Jun 2023</span></div>
+        <ul><li>Developed PHP and MySQL web applications with responsive HTML, CSS, JavaScript and Bootstrap interfaces.</li></ul>
+        <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">JavaScript</span><span class="tag">Bootstrap</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="alt">
+  <div class="container">
+    <div class="head reveal">
+      <span class="eyebrow">Projects</span>
+      <h2 class="title">Selected work</h2>
+      <p class="lead">Production systems across healthcare, HR SaaS, logistics, billing and AI automation.</p>
+    </div>
+
+    <div class="card featured reveal">
+      <div class="info">
+        <span class="pill">● Live · Personal SaaS</span>
+        <h3>Job Finder – AI Job Search &amp; Auto-Apply</h3>
+        <p style="color:var(--muted)">A multi-user SaaS I designed, built and run end to end, used by live test users.</p>
+        <ul>
+          <li>Collects jobs from 10+ sources and 60 company career boards and scores them against each user's resume.</li>
+          <li>Auto-applies by email with tailored resumes, finds HR contacts, sends threaded follow-ups and detects replies.</li>
+          <li>Scheduled engine on GitHub Actions, funnel analytics, A/B email tests and 550+ automated tests.</li>
+        </ul>
+        <div class="tags" style="margin-bottom:22px"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">React</span><span class="tag">MySQL</span><span class="tag">GitHub Actions</span><span class="tag">Gemini AI</span></div>
+        <a href="https://job-finder-client-quf8.onrender.com" target="_blank" rel="noopener" class="btn btn-primary"><i class="fas fa-arrow-up-right-from-square"></i> Open live app</a>
+      </div>
+      <div class="visual">
+        <div class="row"><i class="fas fa-magnifying-glass"></i> Jobs from 10+ sources, scored by AI</div>
+        <div class="row"><i class="fas fa-paper-plane"></i> Auto-apply with tailored resumes</div>
+        <div class="row"><i class="fas fa-reply"></i> HR reply detection &amp; follow-ups</div>
+        <div class="row"><i class="fas fa-chart-line"></i> Reply-rate analytics &amp; A/B tests</div>
+      </div>
+    </div>
+
+    <div class="filters reveal" id="filters">
+      <button class="on" data-f="all">All</button>
+      <button data-f="saas">SaaS &amp; Web</button>
+      <button data-f="ai">AI &amp; Automation</button>
+      <button data-f="mobile">Mobile APIs &amp; Apps</button>
+      <button data-f="live">Live websites</button>
+    </div>
+
+    <div class="grid">
+      <div class="card proj reveal" data-c="saas">
+        <div class="ic"><i class="fas fa-users-gear"></i></div><span class="cat">HR SaaS</span>
+        <h3>HRMS – Multi-Tenant HR Platform</h3>
+        <p>Recruitment, onboarding, payroll, leave, attendance, assets and performance modules, biometric attendance webhooks and auto-generated HR letters.</p>
+        <div class="tags"><span class="tag">Laravel 12</span><span class="tag">React</span><span class="tag">Tailwind</span><span class="tag">MySQL</span></div>
+      </div>
+      <div class="card proj reveal" data-c="saas mobile">
+        <div class="ic"><i class="fas fa-file-invoice"></i></div><span class="cat">Billing</span>
+        <h3>GST Billing &amp; Invoicing</h3>
+        <p>GST invoices, quotations, credit notes, payments, expenses and stock with PDF templates, email/WhatsApp delivery, GST and P&amp;L reports, plus a mobile app.</p>
+        <div class="tags"><span class="tag">Laravel 12</span><span class="tag">REST API</span><span class="tag">OpenAPI</span><span class="tag">Flutter</span></div>
+      </div>
+      <div class="card proj reveal" data-c="ai">
+        <div class="ic"><i class="fab fa-whatsapp"></i></div><span class="cat">Automation</span>
+        <h3>WhatsApp AI Report Assistant</h3>
+        <p>WhatsApp bot that lets managers ask for HR and fleet reports in chat, pulling data from HRMS and Fleet BI APIs with read-only tokens.</p>
+        <div class="tags"><span class="tag">Laravel 12</span><span class="tag">WhatsApp Cloud API</span><span class="tag">REST</span></div>
+      </div>
+      <div class="card proj reveal" data-c="ai">
+        <div class="ic"><i class="fas fa-file-pdf"></i></div><span class="cat">AI · Documents</span>
+        <h3>AI PDF Statement &amp; Invoice Parser</h3>
+        <p>Reads bank statements and invoices from text and scanned PDFs using rule parsers, OCR and a local AI fallback validated by balance checks.</p>
+        <div class="tags"><span class="tag">Laravel 13</span><span class="tag">OCR</span><span class="tag">Ollama</span><span class="tag">Queues</span></div>
+      </div>
+      <div class="card proj reveal" data-c="saas mobile">
+        <div class="ic"><i class="fas fa-user-doctor"></i></div><span class="cat">Healthcare</span>
+        <h3>Doctor Appointment &amp; Therapy Booking</h3>
+        <p>Multi-hospital booking platform deployed for 2 clients, with mobile APIs, WhatsApp OTP login, doctor slots, leave blocking and Razorpay payments.</p>
+        <div class="tags"><span class="tag">Laravel 12</span><span class="tag">Sanctum</span><span class="tag">Razorpay</span></div>
+      </div>
+      <div class="card proj reveal" data-c="saas mobile">
+        <div class="ic"><i class="fas fa-truck"></i></div><span class="cat">Logistics</span>
+        <h3>Fleet &amp; Logistics Management</h3>
+        <p>Vehicles, drivers, trips, fuel, maintenance and tyre lifecycle tracking, plus 26 secure BI APIs for analytics dashboards.</p>
+        <div class="tags"><span class="tag">Laravel 8</span><span class="tag">Passport</span><span class="tag">Firebase</span></div>
+      </div>
+      <div class="card proj reveal" data-c="saas">
+        <div class="ic"><i class="fas fa-microscope"></i></div><span class="cat">Healthcare SaaS</span>
+        <h3>Diagnostic Centre Management</h3>
+        <p>Multi-branch SaaS with subscriptions, attendance, payroll, inventory, teleradiology and PCPNDT compliance records.</p>
+        <div class="tags"><span class="tag">Laravel 11</span><span class="tag">Spatie</span><span class="tag">Razorpay</span></div>
+      </div>
+      <div class="card proj reveal" data-c="mobile">
+        <div class="ic"><i class="fas fa-mobile-screen"></i></div><span class="cat">NGO · Mobile</span>
+        <h3>Field Reporting App</h3>
+        <p>Android app for field staff with dynamic forms, offline drafts, GPS location and photo uploads, managed from a Laravel admin panel.</p>
+        <div class="tags"><span class="tag">Laravel API</span><span class="tag">Flutter</span></div>
+      </div>
+      <div class="card proj reveal" data-c="saas">
+        <div class="ic"><i class="fas fa-hotel"></i></div><span class="cat">Booking</span>
+        <h3>Hotel Booking Platform</h3>
+        <p>Multi-role system (Admin, Vendor, Customer) with room availability APIs, real-time validation and Razorpay payments.</p>
+        <div class="tags"><span class="tag">Laravel</span><span class="tag">Razorpay</span><span class="tag">Queues</span></div>
+      </div>
+      <div class="card proj reveal" data-c="saas">
+        <div class="ic"><i class="fas fa-cart-shopping"></i></div><span class="cat">E-commerce</span>
+        <h3>Multi-Panel E-Commerce</h3>
+        <p>Admin, Dealer and Customer portals with JWT-secured APIs, analytics dashboards, DTDC shipment tracking and OTP alerts.</p>
+        <div class="tags"><span class="tag">Laravel</span><span class="tag">JWT</span><span class="tag">Docker</span><span class="tag">AWS</span></div>
+      </div>
+      <div class="card proj reveal" data-c="live">
+        <div class="ic"><i class="fas fa-graduation-cap"></i></div><span class="cat">Live website</span>
+        <h3>Pharmalife Academy</h3>
+        <p>Online education platform with a custom content management system.</p>
+        <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Bootstrap</span></div>
+        <a class="live" href="https://www.pharmalifeacademy.com/" target="_blank" rel="noopener">Visit site <i class="fas fa-arrow-up-right-from-square"></i></a>
+      </div>
+      <div class="card proj reveal" data-c="live">
+        <div class="ic"><i class="fas fa-store"></i></div><span class="cat">Live website</span>
+        <h3>Muurgighar E-commerce</h3>
+        <p>E-commerce platform with content management and dynamic product handling.</p>
+        <div class="tags"><span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">REST API</span></div>
+        <a class="live" href="https://muurgighar.com/" target="_blank" rel="noopener">Visit site <i class="fas fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <div class="head reveal">
+      <span class="eyebrow">Skills</span>
+      <h2 class="title">Tools I work with</h2>
+    </div>
+    <div class="skills">
+      <div class="card reveal"><h3><i class="fas fa-server" style="color:var(--brand)"></i>&nbsp; Backend</h3><div class="tags"><span class="tag">PHP 8</span><span class="tag">Laravel 8–13</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">Eloquent ORM</span><span class="tag">Queues &amp; Jobs</span></div></div>
+      <div class="card reveal"><h3><i class="fas fa-shield-halved" style="color:var(--brand)"></i>&nbsp; APIs &amp; Auth</h3><div class="tags"><span class="tag">REST APIs</span><span class="tag">OpenAPI</span><span class="tag">Sanctum</span><span class="tag">Passport</span><span class="tag">JWT</span><span class="tag">OTP Auth</span><span class="tag">Spatie RBAC</span><span class="tag">Webhooks</span></div></div>
+      <div class="card reveal"><h3><i class="fab fa-react" style="color:var(--brand)"></i>&nbsp; Frontend</h3><div class="tags"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">Tailwind CSS</span><span class="tag">Bootstrap</span><span class="tag">Blade</span><span class="tag">Flutter (basic)</span></div></div>
+      <div class="card reveal"><h3><i class="fas fa-database" style="color:var(--brand)"></i>&nbsp; Database</h3><div class="tags"><span class="tag">MySQL</span><span class="tag">Migrations</span><span class="tag">Indexing</span><span class="tag">Query Optimization</span></div></div>
+      <div class="card reveal"><h3><i class="fas fa-plug" style="color:var(--brand)"></i>&nbsp; Integrations &amp; AI</h3><div class="tags"><span class="tag">Razorpay</span><span class="tag">Stripe</span><span class="tag">WhatsApp Cloud API</span><span class="tag">Firebase FCM</span><span class="tag">Twilio</span><span class="tag">OpenAI / Gemini</span><span class="tag">Ollama &amp; OCR</span><span class="tag">AWS S3</span></div></div>
+      <div class="card reveal"><h3><i class="fas fa-gears" style="color:var(--brand)"></i>&nbsp; DevOps &amp; Tools</h3><div class="tags"><span class="tag">AWS EC2 / S3</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">CI/CD</span><span class="tag">Git</span><span class="tag">Postman</span><span class="tag">PHPUnit / Pest</span><span class="tag">Agile / Scrum</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="alt">
+  <div class="container">
+    <div class="head reveal">
+      <span class="eyebrow">Education</span>
+      <h2 class="title">Education &amp; certifications</h2>
+    </div>
+    <div class="two">
+      <div class="card edu reveal"><div class="ic"><i class="fas fa-user-graduate"></i></div><span class="when">2026 – Present</span><h3>Master of Computer Applications (MCA)</h3><p style="color:var(--muted)">Vidya Niketan College of Engineering · Savitribai Phule Pune University (SPPU)</p><span class="status">Pursuing · First year</span></div>
+      <div class="card edu reveal"><div class="ic"><i class="fas fa-graduation-cap"></i></div><span class="when">2019 – 2022</span><h3>BBA (Computer Application)</h3><p style="color:var(--muted)">Savitribai Phule Pune University (SPPU), Pune</p><span class="status">Score: 81.43%</span></div>
+    </div>
+    <div class="certs">
+      <div class="card reveal"><h3>Full Stack PHP Development</h3><p>Orange ITech Institute, Pune</p></div>
+      <div class="card reveal"><h3>Python &amp; Machine Learning</h3><p>Certificate course</p><a href="assets/certificates/Python%20%26%20Machine%20Learning-certificate%20(1).png" target="_blank" rel="noopener">View certificate →</a></div>
+      <div class="card reveal"><h3>Android Development Workshop</h3><p>Academic workshop</p></div>
+      <div class="card reveal"><h3>Digital Marketing Workshop</h3><p>Academic workshop</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="resume-cta reveal">
+      <div><h2>Want the full picture?</h2><p>Download my resume for complete experience, projects and skills.</p></div>
+      <div class="cta" style="margin:0">
+        <a href="assets/pdf/Jayshri_Kale_Resume.pdf" download class="btn btn-light"><i class="fas fa-download"></i> Download resume</a>
+        <a href="assets/pdf/Jayshri_Kale_Resume.pdf" target="_blank" rel="noopener" class="btn btn-outline"><i class="fas fa-eye"></i> View online</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="alt">
+  <div class="container">
+    <div class="head reveal">
+      <span class="eyebrow">Contact</span>
+      <h2 class="title">Let's work together</h2>
+      <p class="lead">Open to full-time roles and freelance projects. I usually reply within a day.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="card reveal">
+        <div class="ci"><div class="ic"><i class="fas fa-envelope"></i></div><div><small>Email</small><a href="mailto:jayshrikale459@gmail.com">jayshrikale459@gmail.com</a></div></div>
+        <div class="ci"><div class="ic"><i class="fas fa-phone"></i></div><div><small>Phone / WhatsApp</small><a href="tel:+917499714657">+91 7499714657</a></div></div>
+        <div class="ci"><div class="ic"><i class="fas fa-location-dot"></i></div><div><small>Location</small><span>Pune, Maharashtra, India</span></div></div>
+        <div class="socials" style="margin-top:8px">
+          <a href="https://www.linkedin.com/in/jayshri-kale-122871216/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/jayashrikale1" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://wa.me/917499714657" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <form class="card reveal" id="contactForm" novalidate>
+        <label for="name">Name</label><input id="name" name="name" required placeholder="Your name">
+        <label for="email">Email</label><input id="email" name="email" type="email" required placeholder="you@example.com">
+        <label for="message">Message</label><textarea id="message" name="message" rows="5" required placeholder="How can I help?"></textarea>
+        <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center"><i class="fas fa-paper-plane"></i> Send message</button>
+        <div id="status" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <span>© <span id="year"></span> Jayshri Kale · Full Stack Developer</span>
+    <a href="#home">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Theme
+const root = document.documentElement, themeBtn = document.getElementById('theme');
+const setTheme = t => { root.dataset.theme = t; themeBtn.innerHTML = t === 'dark' ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>'; localStorage.setItem('theme', t); };
+setTheme(localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+themeBtn.onclick = () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
+
+// Mobile menu
+const links = document.getElementById('links');
+document.getElementById('menu').onclick = () => links.classList.toggle('open');
+links.querySelectorAll('a').forEach(a => a.onclick = () => links.classList.remove('open'));
+
+// Active nav link
+const navLinks = [...links.querySelectorAll('a')];
+const navIO = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+}), { rootMargin: '-45% 0px -50% 0px' });
+document.querySelectorAll('section[id]').forEach(s => navIO.observe(s));
+
+// Reveal on scroll
+const revealIO = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); revealIO.unobserve(e.target); }
+}), { threshold: 0.08 });
+document.querySelectorAll('.reveal').forEach(el => revealIO.observe(el));
+
+// Project filter
+document.getElementById('filters').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  document.querySelectorAll('#filters button').forEach(x => x.classList.toggle('on', x === b));
+  const f = b.dataset.f;
+  document.querySelectorAll('.proj').forEach(p => p.classList.toggle('hide', f !== 'all' && !p.dataset.c.split(' ').includes(f)));
+});
+
+// Contact form (EmailJS, same service and template as before)
+if (window.emailjs) emailjs.init('JrxO5On_Vn459MMIv');
+const form = document.getElementById('contactForm'), statusEl = document.getElementById('status');
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const f = form.elements, name = f['name'].value.trim(), email = f['email'].value.trim(), message = f['message'].value.trim();
+  statusEl.className = '';
+  if (!name || !email || !message) { statusEl.textContent = 'Please fill in all fields.'; statusEl.className = 'err'; return; }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { statusEl.textContent = 'Please enter a valid email address.'; statusEl.className = 'err'; return; }
+  const btn = form.querySelector('button'); btn.disabled = true; btn.innerHTML = 'Sending…';
+  try {
+    await emailjs.send('service_odf4fbk', 'template_yp589ua', { from_name: name, from_email: email, message });
+    statusEl.textContent = 'Thank you! Your message has been sent.'; statusEl.className = 'ok'; form.reset();
+  } catch (err) {
+    statusEl.textContent = 'Could not send right now. Please email me at jayshrikale459@gmail.com.'; statusEl.className = 'err';
+  } finally { btn.disabled = false; btn.innerHTML = '<i class="fas fa-paper-plane"></i> Send message'; }
+});
 </script>
-
-            <!-- Resume Download Section -->
-            <section class="section-padding bg-gradient-primary text-white">
-                <div class="container">
-                    <div class="row align-items-center">
-                        <div class="col-lg-6" data-aos="fade-right"
-                            data-aos-offset="300"
-                            data-aos-easing="ease-in-sine">
-                            <h2 class="display-4 fw-bold mb-4">Download My
-                                Resume</h2>
-                            <p class="lead mb-4">Get a detailed overview of my
-                                skills, experience, and qualifications. My
-                                resume includes my complete work history and
-                                technical expertise.</p>
-                            <div
-                                class="d-flex flex-column flex-sm-row gap-3 justify-content-center justify-content-sm-start">
-                                <a href="assets/pdf/Jayshri_Kale_Resume.pdf" target="_blank"
-                                    class="btn btn-light btn-lg rounded-pill px-5 hover-lift mb-3 mb-sm-0"
-                                    data-aos="zoom-in" data-aos-delay="200">
-                                    <i class="fas fa-download me-2"></i>Download
-                                    CV
-                                </a>
-                                <a href="assets/pdf/Jayshri_Kale_Resume.pdf" target="_blank"
-                                    class="btn btn-outline-light btn-lg rounded-pill px-5 hover-lift"
-                                    data-aos="zoom-in" data-aos-delay="400">
-                                    <i class="fas fa-eye me-2"></i>View Online
-                                </a>
-                            </div>
-                        </div>
-                        <div class="col-lg-6" data-aos="fade-left"
-                            data-aos-offset="300"
-                            data-aos-easing="ease-in-sine">
-                            <div class="resume-stats">
-                                <div class="row g-4">
-                                    <div class="col-6">
-                                        <div
-                                            class="p-4 bg-white bg-opacity-10 rounded-3 text-center wow bounceIn"
-                                            data-wow-delay="0.1s">
-                                            <h3
-                                                class="display-4 fw-bold mb-2">3+</h3>
-                                            <p class="mb-0">Years Experience</p>
-                                        </div>
-                                    </div>
-                                    <div class="col-6">
-                                        <div
-                                            class="p-4 bg-white bg-opacity-10 rounded-3 text-center wow bounceIn"
-                                            data-wow-delay="0.2s">
-                                            <h3
-                                                class="display-4 fw-bold mb-2">10+</h3>
-                                            <p class="mb-0">Projects
-                                                Completed</p>
-                                        </div>
-                                    </div>
-                                    <div class="col-6">
-                                        <div
-                                            class="p-4 bg-white bg-opacity-10 rounded-3 text-center wow bounceIn"
-                                            data-wow-delay="0.3s">
-                                            <h3
-                                                class="display-4 fw-bold mb-2">3</h3>
-                                            <p class="mb-0">Companies</p>
-                                        </div>
-                                    </div>
-                                    <div class="col-6">
-                                        <div
-                                            class="p-4 bg-white bg-opacity-10 rounded-3 text-center wow bounceIn"
-                                            data-wow-delay="0.4s">
-                                            <h3
-                                                class="display-4 fw-bold mb-2">4</h3>
-                                            <p class="mb-0">Domains</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Bootstrap JS, AOS, WOW.js -->
-            <script
-                src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
-            <script
-                src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-            <script
-                src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
-
-            <script>
-    AOS.init();
-    new WOW().init();
-</script>
-
-            <style>
-    /* Custom CSS */
-    .hover-lift:hover {
-        transform: translateY(-5px);
-        transition: transform 0.3s ease;
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
-    }
-
-    /* Animation styles */
-    .wow {
-        visibility: hidden;
-    }
-    .wow.bounceIn {
-        animation: bounceIn 1s forwards;
-    }
-
-    @keyframes bounceIn {
-        0% { transform: translateY(2000px); visibility: visible; }
-        60% { transform: translateY(-30px); }
-        80% { transform: translateY(10px); }
-        100% { transform: translateY(0); }
-    }
-
-    @media (max-width: 768px) {
-        .section-padding {
-            padding-top: 60px;
-            padding-bottom: 60px;
-        }
-
-        .col-lg-6 {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-
-        .resume-stats .col-6 {
-            margin-bottom: 15px;
-        }
-    }
-    /* Button 3D Animation */
-.hover-lift {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.hover-lift:hover {
-    transform: perspective(500px) rotateY(10deg) rotateX(5deg) scale(1.05);
-    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
-}
-
-/* Apply a slight tilt effect on hover */
-.btn {
-    transform-style: preserve-3d;
-    transition: transform 0.4s ease, box-shadow 0.3s ease;
-}
-
-.btn:hover {
-    transform: perspective(500px) rotateY(15deg) rotateX(5deg);
-    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
-}
-
-@media (max-width: 576px) {
-    /* Reduce the animation effect for mobile screens */
-    .hover-lift:hover {
-        transform: perspective(500px) rotateY(5deg) rotateX(2deg) scale(1.03);
-    }
-
-    .btn:hover {
-        transform: perspective(500px) rotateY(10deg) rotateX(3deg);
-    }
-}
-
-</style>
-
-            <section id="certifications" class="section-padding bg-light">
-                <div class="container">
-                    <div class="section-title text-center mb-5">
-                        <h2>Professional Certifications</h2>
-                        <div class="title-underline"></div>
-                        <p>Continuous Learning & Professional Development
-                            Journey</p>
-                    </div>
-
-                    <div class="owl-carousel certification-carousel">
-                        <!-- Full Stack PHP Development -->
-                        <div class="certification-card">
-                            <!-- <div class="cert-image">
-                    <img src="/api/placeholder/400/250" alt="PHP Development Certification">
-                    <div class="cert-overlay"></div>
-                </div> -->
-                            <div class="cert-divider"></div>
-                            <div class="cert-content">
-                                <h3>Full Stack PHP Development</h3>
-                                <p class="cert-description">Professional PHP
-                                    Development with Modern Frameworks</p>
-                                <p class="cert-issuer">Issued by: Orange i tech
-                                    Institute</p>
-                                <div class="cert-skills">
-                                    <span>PHP</span>
-                                    <span>Laravel</span>
-                                    <span>MySQL</span>
-                                </div>
-                                <a href="#" class="view-cert-btn">View
-                                    Certificate</a>
-                            </div>
-                        </div>
-
-                        <!-- Android Workshop -->
-                        <div class="certification-card">
-                            <!-- <div class="cert-image">
-                    <img src="/api/placeholder/400/250" alt="Android Development Workshop">
-                    <div class="cert-overlay"></div>
-                </div> -->
-                            <div class="cert-divider"></div>
-                            <div class="cert-content">
-                                <h3>Android Development Workshop</h3>
-                                <p class="cert-description">Hands-on Android
-                                    Application Development Training</p>
-                                <p class="cert-issuer">Issued by: Academic
-                                    Workshop</p>
-                                <div class="cert-skills">
-                                    <span>Android</span>
-                                    <span>Java</span>
-                                    <span>Mobile UI</span>
-                                </div>
-                                <a href="#" class="view-cert-btn">View
-                                    Certificate</a>
-                            </div>
-                        </div>
-
-                        <!-- Digital Marketing Workshop -->
-                        <div class="certification-card">
-                            <!-- <div class="cert-image">
-                    <img src="/api/placeholder/400/250" alt="Digital Marketing Workshop">
-                    <div class="cert-overlay"></div>
-                </div> -->
-                            <div class="cert-divider"></div>
-                            <div class="cert-content">
-                                <h3>Digital Marketing Workshop</h3>
-                                <p class="cert-description">Digital Marketing
-                                    Strategies and Implementation</p>
-                                <p class="cert-issuer">Issued by: Academic
-                                    Workshop</p>
-                                <div class="cert-skills">
-                                    <span>SEO</span>
-                                    <span>Social Media</span>
-                                    <span>Analytics</span>
-                                </div>
-                                <a href="#" class="view-cert-btn">View
-                                    Certificate</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <style>
-.section-padding {
-    padding: 100px 0;
-    background: linear-gradient(to bottom, #f8f9fa, #ffffff);
-}
-
-.section-title h2 {
-    font-size: 2.8rem;
-    font-weight: 700;
-    margin-bottom: 20px;
-    color: #2c3e50;
-}
-
-.title-underline {
-    width: 100px;
-    height: 4px;
-    background: linear-gradient(to right, #2196f3, #1976d2);
-    margin: 0 auto 30px;
-    border-radius: 2px;
-}
-
-.certification-card {
-    background: #fff;
-    border-radius: 15px;
-    overflow: hidden;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-    margin: 20px;
-    transition: all 0.4s ease;
-}
-
-.certification-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
-}
-
-.cert-image {
-    position: relative;
-    height: 220px;
-    overflow: hidden;
-}
-
-.cert-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.4s ease;
-}
-
-.certification-card:hover .cert-image img {
-    transform: scale(1.1);
-}
-
-.cert-overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: linear-gradient(to bottom, rgba(33, 150, 243, 0.1), rgba(33, 150, 243, 0.3));
-}
-
-.cert-divider {
-    height: 4px;
-    background: linear-gradient(to right, #2196f3, #1976d2);
-    margin: 0;
-}
-
-.cert-content {
-    padding: 30px;
-}
-
-.cert-content h3 {
-    font-size: 1.6rem;
-    font-weight: 600;
-    color: #2c3e50;
-    margin-bottom: 15px;
-}
-
-.cert-description {
-    color: #555;
-    margin-bottom: 15px;
-    line-height: 1.7;
-    font-size: 1.1rem;
-}
-
-.cert-issuer {
-    color: #666;
-    font-size: 1rem;
-    margin-bottom: 20px;
-    font-weight: 500;
-}
-
-.cert-skills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 25px;
-}
-
-.cert-skills span {
-    padding: 6px 12px;
-    background: #e3f2fd;
-    color: #1976d2;
-    border-radius: 20px;
-    font-size: 0.9rem;
-    font-weight: 500;
-    transition: all 0.3s ease;
-}
-
-.cert-skills span:hover {
-    background: #2196f3;
-    color: white;
-}
-
-.view-cert-btn {
-    display: inline-block;
-    padding: 10px 25px;
-    background: transparent;
-    color: #2196f3;
-    border: 2px solid #2196f3;
-    border-radius: 25px;
-    font-weight: 500;
-    text-decoration: none;
-    transition: all 0.3s ease;
-}
-
-.view-cert-btn:hover {
-    background: #2196f3;
-    color: white;
-    transform: translateY(-2px);
-}
-
-/* Owl Carousel Custom Styles */
-.owl-nav button {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 45px;
-    height: 45px;
-    border-radius: 50% !important;
-    background: white !important;
-    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1) !important;
-    transition: all 0.3s ease;
-}
-
-.owl-nav button span {
-    font-size: 1.8rem;
-    color: #2196f3;
-}
-
-.owl-nav button:hover {
-    background: #2196f3 !important;
-    transform: translateY(-50%) scale(1.1);
-}
-
-.owl-nav button:hover span {
-    color: white;
-}
-
-.owl-prev {
-    left: -22px;
-}
-
-.owl-next {
-    right: -22px;
-}
-
-.owl-dots {
-    margin-top: 40px;
-}
-
-.owl-dot span {
-    width: 10px !important;
-    height: 10px !important;
-    margin: 5px 7px !important;
-    background: #d6d6d6 !important;
-    display: block;
-    transition: all 0.3s ease;
-    border-radius: 30px !important;
-}
-
-.owl-dot.active span {
-    width: 25px !important;
-    background: #2196f3 !important;
-}
-
-@media (max-width: 768px) {
-    .section-title h2 {
-        font-size: 2.2rem;
-    }
-    
-    .cert-content {
-        padding: 20px;
-    }
-    
-    .cert-content h3 {
-        font-size: 1.4rem;
-    }
-    
-    .owl-nav {
-        display: none;
-    }
-    
-    .certification-card {
-        margin: 10px;
-    }
-}
-</style>
-            <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-            <script
-                src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
-
-            <section id="education" class="py-5">
-                <div class="container">
-                    <div class="text-center mb-5" data-aos="fade-up">
-                        <h2 class="display-6 mb-3 fw-bold text-dark">Academic
-                            Journey</h2>
-                        <p class="lead text-muted">Exploring Knowledge, Pursuing
-                            Excellence</p>
-                    </div>
-
-                    <div class="row g-4">
-                        <!-- Master's Degree -->
-                        <div class="col-lg-3 col-md-6" data-aos="fade-right"
-                            data-aos-delay="0">
-                            <div
-                                class="card h-100 border-0 shadow-lg education-card">
-                                <div class="card-body p-4">
-                                    <div class="d-flex align-items-center mb-3">
-                                        <div
-                                            class="icon-wrapper bg-primary text-white rounded-circle p-3 me-3 shadow">
-                                            <i
-                                                class="fas fa-user-graduate fs-3"></i>
-                                        </div>
-                                        <div>
-                                            <h5
-                                                class="card-title mb-1 fw-bold">MCA</h5>
-                                            <small class="text-muted">Master's
-                                                Degree | 2026 - Present</small>
-                                        </div>
-                                    </div>
-                                    <p class="card-text text-muted mb-3">
-                                        Master of Computer Applications (first year,
-                                        pursuing) at Vidya Niketan College of
-                                        Engineering, Savitribai Phule Pune
-                                        University (SPPU).
-                                    </p>
-                                    <div
-                                        class="d-flex justify-content-between align-items-center">
-                                        <span
-                                            class="badge bg-primary bg-opacity-10 text-primary">
-                                            Pursuing
-                                        </span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Bachelor's Degree -->
-                        <div class="col-lg-3 col-md-6" data-aos="fade-right"
-                            data-aos-delay="0">
-                            <div
-                                class="card h-100 border-0 shadow-lg education-card">
-                                <div class="card-body p-4">
-                                    <div class="d-flex align-items-center mb-3">
-                                        <div
-                                            class="icon-wrapper bg-primary text-white rounded-circle p-3 me-3 shadow">
-                                            <i
-                                                class="fas fa-graduation-cap fs-3"></i>
-                                        </div>
-                                        <div>
-                                            <h5
-                                                class="card-title mb-1 fw-bold">BBA
-                                                (Computer Application)</h5>
-                                            <small class="text-muted">Bachelor's
-                                                Degree | 2019 - 2022</small>
-                                        </div>
-                                    </div>
-                                    <p class="card-text text-muted mb-3">
-                                        Comprehensive BBA program with focus on
-                                        computer applications and business
-                                        administration from Savitribai Phule
-                                        Pune University (SPPU).
-                                    </p>
-                                    <div
-                                        class="d-flex justify-content-between align-items-center">
-                                        <span
-                                            class="badge bg-primary bg-opacity-10 text-primary">
-                                            Score: 81.43%
-                                        </span>
-                                        <a href="#"
-                                            class="btn btn-outline-primary btn-sm">
-                                            View Details <i
-                                                class="fas fa-arrow-right ms-2"></i>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- HSC -->
-                        <div class="col-lg-3 col-md-6" data-aos="fade-up"
-                            data-aos-delay="100">
-                            <div
-                                class="card h-100 border-0 shadow-lg education-card">
-                                <div class="card-body p-4">
-                                    <div class="d-flex align-items-center mb-3">
-                                        <div
-                                            class="icon-wrapper bg-success text-white rounded-circle p-3 me-3 shadow">
-                                            <i class="fas fa-school fs-3"></i>
-                                        </div>
-                                        <div>
-                                            <h5
-                                                class="card-title mb-1 fw-bold">Higher
-                                                Secondary Education</h5>
-                                            <small class="text-muted">HSC | SPPU
-                                                University</small>
-                                        </div>
-                                    </div>
-                                    <p class="card-text text-muted mb-3">
-                                        Completed Higher Secondary Certificate
-                                        (HSC) from Savitribai Phule Pune
-                                        University with strong academic
-                                        performance.
-                                    </p>
-                                    <div
-                                        class="d-flex justify-content-between align-items-center">
-                                        <span
-                                            class="badge bg-success bg-opacity-10 text-success">
-                                            HSC Completed
-                                        </span>
-                                        <a href="#"
-                                            class="btn btn-outline-success btn-sm">
-                                            View Details <i
-                                                class="fas fa-arrow-right ms-2"></i>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- SSC -->
-                        <div class="col-lg-3 col-md-6" data-aos="fade-left"
-                            data-aos-delay="200">
-                            <div
-                                class="card h-100 border-0 shadow-lg education-card">
-                                <div class="card-body p-4">
-                                    <div class="d-flex align-items-center mb-3">
-                                        <div
-                                            class="icon-wrapper bg-info text-white rounded-circle p-3 me-3 shadow">
-                                            <i class="fas fa-book fs-3"></i>
-                                        </div>
-                                        <div>
-                                            <h5
-                                                class="card-title mb-1 fw-bold">Secondary
-                                                School Education</h5>
-                                            <small class="text-muted">SSC |
-                                                MSPM</small>
-                                        </div>
-                                    </div>
-                                    <p class="card-text text-muted mb-3">
-                                        Completed Secondary School Certificate
-                                        (SSC) from Marathwada Shikshan Prasarak
-                                        Mandal with exceptional academic
-                                        performance.
-                                    </p>
-                                    <div
-                                        class="d-flex justify-content-between align-items-center">
-                                        <span
-                                            class="badge bg-info bg-opacity-10 text-info">
-                                            Score: 90.60%
-                                        </span>
-                                        <a href="#"
-                                            class="btn btn-outline-info btn-sm">
-                                            View Details <i
-                                                class="fas fa-arrow-right ms-2"></i>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <style>
-    /* Keeping all the original styles */
-    body {
-        perspective: 1000px;
-        background: linear-gradient(135deg, #f6f8f9 0%, #e5ebee 100%);
-        font-family: 'Arial', sans-serif;
-    }
-
-    .education-card {
-        transition: all 0.6s cubic-bezier(0.25, 0.1, 0.25, 1);
-        transform-style: preserve-3d;
-        position: relative;
-        background: white;
-        border: none;
-        overflow: hidden;
-    }
-
-    .education-card::before {
-        content: '';
-        position: absolute;
-        top: -50%;
-        left: -50%;
-        width: 200%;
-        height: 200%;
-        background: linear-gradient(45deg,
-                transparent,
-                rgba(255, 255, 255, 0.1),
-                transparent);
-        transform: rotate(-45deg);
-        transition: all 0.6s ease;
-        opacity: 0;
-    }
-
-    .education-card:hover::before {
-        opacity: 1;
-    }
-
-    .education-card:hover {
-        transform: rotateX(10deg) rotateY(-10deg) translateZ(50px) scale(1.05);
-        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
-    }
-
-    .icon-wrapper {
-        transition: all 0.5s ease;
-        box-shadow: 0 0 15px rgba(0, 123, 255, 0.5);
-        animation: pulse 2s infinite alternate;
-    }
-
-    .education-card:hover .icon-wrapper {
-        transform: rotate(360deg);
-        box-shadow: 0 0 25px rgba(0, 123, 255, 0.8);
-    }
-
-    @keyframes float {
-        0% { transform: translateY(0px); }
-        50% { transform: translateY(-10px); }
-        100% { transform: translateY(0px); }
-    }
-
-    @keyframes pulse {
-        from { box-shadow: 0 0 15px rgba(0, 123, 255, 0.5); }
-        to { box-shadow: 0 0 25px rgba(0, 123, 255, 0.8); }
-    }
-
-    .badge {
-        transform: translateZ(20px);
-        transition: all 0.3s ease;
-    }
-
-    .btn {
-        transition: all 0.4s ease;
-        transform-style: preserve-3d;
-    }
-
-    .btn:hover {
-        transform: translateZ(10px) scale(1.05);
-    }
-</style>
-
-            
-
-            <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            const testimonialCards = document.querySelectorAll('.testimonial-card');
-
-            testimonialCards.forEach(card => {
-                card.addEventListener('mousemove', function (e) {
-                    const rect = this.getBoundingClientRect();
-                    const centerX = rect.left + rect.width / 2;
-                    const centerY = rect.top + rect.height / 2;
-
-                    const angleX = -(e.clientY - centerY) / 20;
-                    const angleY = (e.clientX - centerX) / 20;
-
-                    this.style.transform = `
-                    rotateX(${angleX}deg) 
-                    rotateY(${angleY}deg) 
-                    translateZ(50px) 
-                    scale(1.05)
-                `;
-                });
-
-                card.addEventListener('mouseleave', function () {
-                    this.style.transform = `
-                    rotateX(0deg) 
-                    rotateY(0deg) 
-                    translateZ(0) 
-                    scale(1)
-                `;
-                });
-            });
-        });
-    </script>
-            <style>
-        :root {
-            --primary-gradient: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%);
-            --card-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-        }
-
-        body {
-            font-family: 'Poppins', sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f7f9;
-            perspective: 1000px;
-        }
-
-        .testimonials-section {
-            padding: 100px 0;
-            background: linear-gradient(135deg, #f6f8f9 0%, #e5ebee 100%);
-        }
-
-        .section-header {
-            margin-bottom: 60px;
-            text-align: center;
-            transform: translateZ(50px);
-        }
-
-        .section-header h2 {
-            font-size: 2.5rem;
-            font-weight: 700;
-            color: #2d2d2d;
-            margin-bottom: 15px;
-            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
-        }
-
-        .title-line {
-            width: 100px;
-            height: 4px;
-            background: var(--primary-gradient);
-            margin: 0 auto 25px;
-            border-radius: 2px;
-        }
-
-        .testimonials-wrapper {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 15px;
-        }
-
-        .testimonial-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 30px;
-        }
-
-        .testimonial-card {
-            background: white;
-            padding: 40px;
-            border-radius: 15px;
-            box-shadow: var(--card-shadow);
-            transition: all 0.6s cubic-bezier(0.25, 0.1, 0.25, 1);
-            transform-style: preserve-3d;
-            position: relative;
-            text-align: center;
-            overflow: hidden;
-            transform: rotateX(0) rotateY(0) translateZ(0);
-        }
-
-        .testimonial-card::before {
-            content: '';
-            position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: linear-gradient(45deg,
-                    transparent,
-                    rgba(255, 255, 255, 0.1),
-                    transparent);
-            transform: rotate(-45deg);
-            transition: all 0.6s ease;
-            opacity: 0;
-        }
-
-        .testimonial-card:hover::before {
-            opacity: 1;
-        }
-
-        .testimonial-card:hover {
-            transform:
-                rotateX(5deg) rotateY(-5deg) translateZ(50px) scale(1.05);
-            box-shadow: 0 30px 50px rgba(0, 0, 0, 0.2);
-        }
-
-        .client-image {
-            width: 120px;
-            height: 120px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 4px solid #6a11cb;
-            margin: 0 auto 20px;
-            transition: all 0.5s ease;
-            transform-style: preserve-3d;
-        }
-
-        .testimonial-card:hover .client-image {
-            transform:
-                rotate(360deg) scale(1.1) translateZ(30px);
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
-        }
-
-        .rating {
-            display: flex;
-            justify-content: center;
-            margin-bottom: 15px;
-            transform: translateZ(20px);
-        }
-
-        .rating .fa-star {
-            color: #ffc107;
-            font-size: 1.5rem;
-            margin: 0 3px;
-            transition: transform 0.3s ease;
-        }
-
-        .testimonial-card:hover .rating .fa-star {
-            transform: scale(1.2);
-        }
-
-        .testimonial-text {
-            font-style: italic;
-            position: relative;
-            transform: translateZ(10px);
-        }
-
-        .testimonial-text::before,
-        .testimonial-text::after {
-            content: '"';
-            color: #6a11cb;
-            font-size: 2rem;
-            position: absolute;
-            opacity: 0.3;
-        }
-
-        .testimonial-text::before {
-            left: -20px;
-            top: -10px;
-        }
-
-        .testimonial-text::after {
-            right: -20px;
-            bottom: -10px;
-        }
-
-        .client-info {
-            transform: translateZ(15px);
-        }
-
-        /* Responsive Design */
-        @media (max-width: 992px) {
-            .testimonial-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (max-width: 768px) {
-            .testimonial-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
-
-            <!-- Add this CSS to your existing styles -->
-            <style>
-        /* Resume Section Styles */
-        .bg-gradient-primary {
-            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-        }
-
-        .hover-lift {
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .hover-lift:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
-        }
-    </style>
-
-            <!-- Add this JavaScript to initialize the carousel -->
-            <script>
-        $(document).ready(function () {
-            // Initialize Certification Carousel
-            $('.certification-carousel').owlCarousel({
-                loop: true,
-                margin: 20,
-                nav: true,
-                dots: true,
-                autoplay: true,
-                autoplayTimeout: 5000,
-                autoplayHoverPause: true,
-                responsive: {
-                    0: { items: 1 },
-                    768: { items: 2 },
-                    1024: { items: 3 }
-                }
-            });
-
-            // Initialize Testimonial Carousel
-            $('.testimonial-carousel').owlCarousel({
-                loop: true,
-                margin: 20,
-                nav: true,
-                dots: true,
-                autoplay: true,
-                autoplayTimeout: 6000,
-                responsive: {
-                    0: { items: 1 },
-                    768: { items: 2 },
-                    1024: { items: 3 }
-                }
-            });
-        });
-    </script>
-
-            <!-- Skills Section -->
-            <section id="skills" class="section-padding bg-light">
-                <div class="container">
-                    <!-- Section Title -->
-                    <div class="section-title text-center" data-aos="fade-up">
-                        <h2>My Skills</h2>
-                        <p>Technologies I use to build production applications</p>
-                    </div>
-
-                    <div class="row text-center">
-                        <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
-                            <div class="skill-icon-box h-100">
-                                <i class="fas fa-server fa-3x text-danger mb-3 animated-icon"></i>
-                                <h5 class="mt-2">Backend</h5>
-                                <div class="skill-tags">
-                                    <span>PHP 8</span>
-                                    <span>Laravel 8 / 11 / 12</span>
-                                    <span>Eloquent ORM</span>
-                                    <span>MVC</span>
-                                    <span>Queues & Jobs</span>
-                                    <span>Node.js / Express</span>
-                                    <span>Composer</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
-                            <div class="skill-icon-box h-100">
-                                <i class="fas fa-shield-alt fa-3x text-success mb-3 animated-icon"></i>
-                                <h5 class="mt-2">APIs & Auth</h5>
-                                <div class="skill-tags">
-                                    <span>RESTful APIs</span>
-                                    <span>Laravel Sanctum</span>
-                                    <span>Laravel Passport</span>
-                                    <span>JWT</span>
-                                    <span>OTP Auth</span>
-                                    <span>Spatie Permission</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
-                            <div class="skill-icon-box h-100">
-                                <i class="fab fa-react fa-3x text-info mb-3 animated-icon"></i>
-                                <h5 class="mt-2">Frontend</h5>
-                                <div class="skill-tags">
-                                    <span>React</span>
-                                    <span>JavaScript</span>
-                                    <span>Tailwind CSS</span>
-                                    <span>Bootstrap</span>
-                                    <span>Blade</span>
-                                    <span>Flutter (basic)</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="400">
-                            <div class="skill-icon-box h-100">
-                                <i class="fas fa-database fa-3x text-primary mb-3 animated-icon"></i>
-                                <h5 class="mt-2">Database</h5>
-                                <div class="skill-tags">
-                                    <span>MySQL</span>
-                                    <span>Migrations</span>
-                                    <span>Seeders</span>
-                                    <span>Indexing</span>
-                                    <span>Query Optimization</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="500">
-                            <div class="skill-icon-box h-100">
-                                <i class="fas fa-plug fa-3x text-warning mb-3 animated-icon"></i>
-                                <h5 class="mt-2">Integrations</h5>
-                                <div class="skill-tags">
-                                    <span>Razorpay</span>
-                                    <span>Stripe</span>
-                                    <span>Firebase FCM</span>
-                                    <span>Twilio</span>
-                                    <span>WhatsApp API</span>
-                                    <span>OpenAI / Gemini API</span>
-                                    <span>Ollama &amp; OCR</span>
-                                    <span>Brevo</span>
-                                    <span>AWS S3</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="600">
-                            <div class="skill-icon-box h-100">
-                                <i class="fab fa-aws fa-3x text-secondary mb-3 animated-icon"></i>
-                                <h5 class="mt-2">DevOps & Tools</h5>
-                                <div class="skill-tags">
-                                    <span>AWS EC2 / S3</span>
-                                    <span>Docker</span>
-                                    <span>CI/CD</span>
-                                    <span>GitHub Actions</span>
-                                    <span>Git & GitHub</span>
-                                    <span>Postman</span>
-                                    <span>Swagger</span>
-                                    <span>Agile / Scrum</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <style>
-    /* Card Animation */
-    .skill-icon-box {
-        background: #fff;
-        border-radius: 15px;
-        padding: 30px;
-        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
-        transform: scale(1);
-        transition: transform 0.4s ease, box-shadow 0.4s ease;
-        cursor: pointer;
-        position: relative;
-        overflow: hidden;
-    }
-
-    .skill-tags {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 8px;
-        margin-top: 12px;
-    }
-
-    .skill-tags span {
-        background: #eef2ff;
-        color: #333;
-        border-radius: 20px;
-        padding: 5px 12px;
-        font-size: 0.9rem;
-    }
-
-    .skill-icon-box:hover {
-        transform: translateY(-6px);
-        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
-    }
-
-    /* Icon Animation */
-    .animated-icon {
-        transition: transform 0.4s ease, color 0.4s ease;
-    }
-
-    .skill-icon-box:hover .animated-icon {
-        transform: rotate(360deg) scale(1.3);
-        color: #007bff;
-    }
-
-    /* AOS (Animate on Scroll) Integration */
-    [data-aos] {
-        opacity: 0;
-        transform: translateY(30px);
-        transition: opacity 0.8s ease-out, transform 0.8s ease-out;
-    }
-
-    [data-aos].aos-animate {
-        opacity: 1;
-        transform: translateY(0);
-    }
-
-    /* Section Styles */
-    #skills {
-        background-color: #f8f9fa;
-    }
-
-    .section-title h2 {
-        font-size: 2.5rem;
-        font-weight: 600;
-        margin-bottom: 20px;
-        color: #333;
-    }
-
-    .section-title p {
-        font-size: 1.1rem;
-        color: #777;
-    }
-</style>
-
-            <!-- Contact Section -->
-            <section id="contact" class="section-padding bg-light">
-                <div class="container">
-                    <div class="section-title" data-aos="fade-up">
-                        <h2>Contact Me</h2>
-                        <p>Get in touch for collaborations and opportunities</p>
-                    </div>
-
-                    <div class="row">
-                        <div class="col-lg-6" data-aos="fade-up">
-                            <div class="contact-form">
-                                <form id="contactForm">
-                                    <div class="mb-4">
-                                        <input type="text" id="name" name="name"
-                                            class="form-control"
-                                            placeholder="Your Name"
-                                            required>
-                                    </div>
-                                    <div class="mb-4">
-                                        <input type="email" id="email"
-                                            name="email"
-                                            class="form-control"
-                                            placeholder="Your Email" required>
-                                    </div>
-                                    <div class="mb-4">
-                                        <textarea id="message" name="message"
-                                            class="form-control" rows="5"
-                                            placeholder="Your Message"
-                                            required></textarea>
-                                    </div>
-                                    <button type="submit"
-                                        class="btn submit-btn w-100">
-                                        Send Message
-                                        <i class="fas fa-paper-plane ms-2"></i>
-                                    </button>
-                                    <div id="status-message"></div>
-                                </form>
-                            </div>
-                        </div>
-
-                        <div class="col-lg-6" data-aos="fade-up"
-                            data-aos-delay="100">
-                            <div class="contact-info">
-                                <h3 class="mb-4">Let's Connect</h3>
-                                <div class="contact-info-item">
-                                    <div class="contact-info-icon">
-                                        <i class="fas fa-phone"></i>
-                                    </div>
-                                    <div>
-                                        <h5>Phone</h5>
-                                        <p>+91 7499714657</p>
-                                    </div>
-                                </div>
-                                <div class="contact-info-item">
-                                    <div class="contact-info-icon">
-                                        <i class="fas fa-envelope"></i>
-                                    </div>
-                                    <div>
-                                        <h5>Email</h5>
-                                        <p>jayshrikale459@gmail.com</p>
-                                    </div>
-                                </div>
-                                <div class="contact-info-item">
-                                    <div class="contact-info-icon">
-                                        <i class="fas fa-map-marker-alt"></i>
-                                    </div>
-                                    <div>
-                                        <h5>Location</h5>
-                                        <p>Pune, Maharashtra, India</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <script type="text/javascript"
-                src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-
-            <script>
-        // Initialize EmailJS with your User ID
-        (function () {
-            try {
-                emailjs.init("JrxO5On_Vn459MMIv");
-                console.log('EmailJS initialized successfully');
-            } catch (error) {
-                console.error('EmailJS initialization error:', error);
-            }
-        })();
-
-        document.addEventListener('DOMContentLoaded', function () {
-            const form = document.getElementById('contactForm');
-            const statusMessage = document.getElementById('status-message');
-
-            // Email validation function
-            function isValidEmail(email) {
-                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-                return emailRegex.test(email);
-            }
-
-            // Show status message with custom styling
-            function showStatus(message, className) {
-                statusMessage.innerHTML = message;
-                statusMessage.className = className;
-                statusMessage.style.display = 'block';
-                statusMessage.style.color = className === 'error-message' ? 'red' : 'green';
-                statusMessage.style.marginTop = '10px';
-                statusMessage.style.padding = '10px';
-                statusMessage.style.borderRadius = '4px';
-                statusMessage.style.backgroundColor = className === 'error-message' ? '#ffe6e6' : '#e6ffe6';
-
-                // Auto-hide success messages after 5 seconds
-                if (className === 'success-message') {
-                    setTimeout(() => {
-                        statusMessage.style.display = 'none';
-                    }, 5000);
-                }
-            }
-
-            // Reset submit button
-            function resetButton(submitBtn) {
-                submitBtn.disabled = false;
-                submitBtn.innerHTML = 'Send Message <i class="fas fa-paper-plane ms-2"></i>';
-            }
-
-            // Validate single field and show error
-            function validateField(input, fieldName) {
-                if (!input.value.trim()) {
-                    showStatus(`Please enter your ${fieldName}.`, 'error-message');
-                    input.focus();
-                    return false;
-                }
-                return true;
-            }
-
-            form.addEventListener('submit', async function (event) {
-                event.preventDefault();
-
-                // Get form elements
-                const submitBtn = form.querySelector('button[type="submit"]');
-                const nameInput = document.getElementById('name');
-                const emailInput = document.getElementById('email');
-                const messageInput = document.getElementById('message');
-
-                // Clear previous error messages
-                statusMessage.style.display = 'none';
-
-                // Disable submit button
-                submitBtn.disabled = true;
-                submitBtn.innerHTML = 'Sending...';
-
-                // Validate name first
-                if (!validateField(nameInput, 'name')) {
-                    resetButton(submitBtn);
-                    return;
-                }
-
-                // Validate email
-                if (!validateField(emailInput, 'email')) {
-                    resetButton(submitBtn);
-                    return;
-                }
-
-                // Validate email format
-                if (!isValidEmail(emailInput.value.trim())) {
-                    showStatus('Please enter a valid email address.', 'error-message');
-                    emailInput.focus();
-                    resetButton(submitBtn);
-                    return;
-                }
-
-                // Validate message
-                if (!validateField(messageInput, 'message')) {
-                    resetButton(submitBtn);
-                    return;
-                }
-
-                try {
-                    console.log('Attempting to send email with EmailJS...');
-
-                    const response = await emailjs.send(
-                        "service_odf4fbk",
-                        "template_yp589ua",
-                        {
-                            from_name: nameInput.value.trim(),
-                            from_email: emailInput.value.trim(),
-                            message: messageInput.value.trim()
-                        }
-                    );
-
-                    console.log('EmailJS Response:', response);
-                    showStatus('Message sent successfully!', 'success-message');
-                    form.reset();
-
-                } catch (error) {
-                    console.error('EmailJS Error:', error);
-                    showStatus(`Failed to send message. Please try again later. (Error: ${error.text || 'Unknown error'})`, 'error-message');
-                } finally {
-                    resetButton(submitBtn);
-                }
-            });
-        });
-    </script>
-
-            <!-- Footer -->
-            <footer class="footer">
-                <div class="container">
-                    <div class="footer-content">
-                        <div class="row">
-                            <!-- About Section -->
-                            <div class="col-lg-4 mb-4">
-                                <h3 class="footer-title">About Me</h3>
-                                <p>
-                                    Passionate Full Stack Developer dedicated to
-                                    creating beautiful
-                                    and functional web applications. Always
-                                    eager to take on new
-                                    challenges and deliver exceptional results.
-                                </p>
-                                <div class="social-icons mt-4">
-                                    <a
-                                        href="https://www.linkedin.com/in/jayshri-kale-122871216/"
-                                        class="social-icon"
-                                        aria-label="LinkedIn">
-                                        <i class="fab fa-linkedin-in"></i>
-                                    </a>
-                                    <a href="https://github.com/jayashrikale1/"
-                                        class="social-icon" aria-label="GitHub">
-                                        <i class="fab fa-github"></i>
-                                    </a>
-                                    <a
-                                        href="https://www.instagram.com/its_jayu6151/profilecard/?igsh=ZGxzaWhxaTA5MW9q"
-                                        class="social-icon"
-                                        aria-label="Instagram">
-                                        <i class="fab fa-instagram"></i>
-                                    </a>
-                                    <a href="https://wa.me/917499714657" class="social-icon"
-                                        aria-label="WhatsApp">
-                                        <i class="fab fa-whatsapp"></i>
-                                    </a>
-                                </div>
-                            </div>
-
-                            <!-- Quick Links Section -->
-                            <div class="col-lg-4 mb-4">
-                                <h3 class="footer-title">Quick Links</h3>
-                                <nav>
-                                    <ul class="footer-links list-unstyled">
-                                        <li><a href="#home">Home</a></li>
-                                        <li><a href="#about">About</a></li>
-                                        <li><a
-                                                href="#projects">Projects</a></li>
-                                        <li><a href="#skills">Skills</a></li>
-                                        <li><a href="#contact">Contact</a></li>
-                                    </ul>
-                                </nav>
-                            </div>
-
-                            <!-- Contact Info Section -->
-                            <div class="col-lg-4 mb-4">
-                                <h3 class="footer-title">Contact Info</h3>
-                                <ul class="footer-links list-unstyled">
-                                    <li>
-                                        <i class="fas fa-phone me-2"
-                                            aria-hidden="true"></i>
-                                        <a href="tel:+917499714657">+91
-                                            7499714657</a>
-                                    </li>
-                                    <li>
-                                        <i class="fas fa-envelope me-2"
-                                            aria-hidden="true"></i>
-                                        <a
-                                            href="mailto:jayshrikale459@gmail.com">jayshrikale459@gmail.com</a>
-                                    </li>
-                                    <li>
-                                        <i class="fas fa-map-marker-alt me-2"
-                                            aria-hidden="true"></i>
-                                        <address class="d-inline">Pune,
-                                            Maharashtra, India</address>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="footer-bottom text-center">
-                        <p class="mb-0">&copy; 2026 Jayshri Kale. All rights
-                            reserved.</p>
-                    </div>
-                </div>
-            </footer>
-
-            <!-- Scripts -->
-            <script
-                src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-            <script
-                src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-            <script
-                src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
-            <script
-                src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-
-            <script>
-        // Initialize AOS
-        AOS.init({
-            duration: 1000,
-            once: true
-        });
-
-        // Initialize Owl Carousel
-        $(document).ready(function () {
-            $('.project-carousel').owlCarousel({
-                loop: true,
-                margin: 20,
-                nav: true,
-                dots: true,
-                autoplay: true,
-                autoplayTimeout: 5000,
-                autoplayHoverPause: true,
-                responsive: {
-                    0: { items: 1 },
-                    768: { items: 2 },
-                    1024: { items: 3 }
-                }
-            });
-        });
-
-        // Navbar Scroll Effect
-        window.addEventListener('scroll', function () {
-            const navbar = document.querySelector('.navbar');
-            if (window.scrollY > 50) {
-                navbar.classList.add('scrolled');
-            } else {
-                navbar.classList.remove('scrolled');
-            }
-        });
-
-        // Smooth Scrolling
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
-            });
-        });
-
-        // Theme Toggle
-        function toggleTheme() {
-            document.body.classList.toggle('dark-mode');
-            const icon = document.querySelector('.theme-toggle i');
-            icon.classList.toggle('fa-sun');
-            icon.classList.toggle('fa-moon');
-        }
-
-        // Form Submission
-        document.getElementById('contactForm').addEventListener('submit', function (e) {
-            e.preventDefault();
-            // Add your form submission logic here
-            alert('Thank you for your message! I will get back to you soon.');
-            this.reset();
-        });
-
-        // Progress Bar Animation
-        function animateProgressBars() {
-            const progressBars = document.querySelectorAll('.progress-bar');
-            progressBars.forEach(bar => {
-                const width = bar.style.width;
-                bar.style.width = '0';
-                setTimeout(() => {
-                    bar.style.width = width;
-                }, 100);
-            });
-        }
-
-        // Animate progress bars when skills section is in view
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    animateProgressBars();
-                }
-            });
-        });
-
-        observer.observe(document.querySelector('#skills'));
-
-        // Typed.js Effect for Hero Section
-        document.addEventListener('DOMContentLoaded', function () {
-            const titles = ['Full Stack Developer', 'Laravel · React · Node.js', 'SaaS & AI Automation Developer'];
-
-            let currentTitleIndex = 0;
-            const heroSubtitle = document.querySelector('.hero-subtitle');
-
-            function typeTitle() {
-                let currentTitle = titles[currentTitleIndex];
-                let charIndex = 0;
-
-                heroSubtitle.textContent = '';
-
-                function type() {
-                    if (charIndex < currentTitle.length) {
-                        heroSubtitle.textContent += currentTitle[charIndex];
-                        charIndex++;
-                        setTimeout(type, 100);
-                    } else {
-                        setTimeout(erase, 2000);
-                    }
-                }
-
-                function erase() {
-                    if (heroSubtitle.textContent.length > 0) {
-                        heroSubtitle.textContent = heroSubtitle.textContent.slice(0, -1);
-                        setTimeout(erase, 50);
-                    } else {
-                        currentTitleIndex = (currentTitleIndex + 1) % titles.length;
-                        setTimeout(typeTitle, 500);
-                    }
-                }
-
-                type();
-            }
-
-            typeTitle();
-        });
-
-        // Parallax Effect for Hero Section
-        document.addEventListener('mousemove', function (e) {
-            const hero = document.querySelector('.hero');
-            const mouseX = e.clientX / window.innerWidth;
-            const mouseY = e.clientY / window.innerHeight;
-
-            hero.style.backgroundPosition = `${mouseX * 50}% ${mouseY * 50}%`;
-        });
-
-        // Project Filter Animation
-        const projectCards = document.querySelectorAll('.project-card');
-
-        projectCards.forEach(card => {
-            card.addEventListener('mouseenter', function () {
-                this.style.transform = 'translateY(-10px)';
-            });
-
-            card.addEventListener('mouseleave', function () {
-                this.style.transform = 'translateY(0)';
-            });
-        });
-
-        // Navbar Active Link Update
-        window.addEventListener('scroll', function () {
-            const sections = document.querySelectorAll('section');
-            const navLinks = document.querySelectorAll('.nav-link');
-
-            let current = '';
-
-            sections.forEach(section => {
-                const sectionTop = section.offsetTop;
-                const sectionHeight = section.clientHeight;
-
-                if (window.pageYOffset >= sectionTop - 60) {
-                    current = section.getAttribute('id');
-                }
-            });
-
-            navLinks.forEach(link => {
-                link.classList.remove('active');
-                if (link.getAttribute('href').slice(1) === current) {
-                    link.classList.add('active');
-                }
-            });
-        });
-
-        // Mobile Menu Toggle
-        const navbarToggler = document.querySelector('.navbar-toggler');
-        const navbarCollapse = document.querySelector('.navbar-collapse');
-
-        navbarToggler.addEventListener('click', function () {
-            navbarCollapse.classList.toggle('show');
-        });
-
-        // Close mobile menu when clicking outside
-        document.addEventListener('click', function (e) {
-            if (!navbarCollapse.contains(e.target) && !navbarToggler.contains(e.target)) {
-                navbarCollapse.classList.remove('show');
-            }
-        });
-
-        // Loading Animation
-        window.addEventListener('load', function () {
-            document.body.classList.add('loaded');
-        });
-
-
-        window.addEventListener('scroll', function () {
-            if (window.pageYOffset > 300) {
-                backToTopButton.classList.add('show');
-            } else {
-                backToTopButton.classList.remove('show');
-            }
-        });
-
-        backToTopButton.addEventListener('click', function () {
-            window.scrollTo({
-                top: 0,
-                behavior: 'smooth'
-            });
-        });
-
-        // Form Validation
-        const contactForm = document.getElementById('contactForm');
-
-        contactForm.addEventListener('submit', function (e) {
-            e.preventDefault();
-
-            const formData = new FormData(this);
-            const formErrors = validateForm(formData);
-
-            if (Object.keys(formErrors).length === 0) {
-                // Form is valid, you can submit it here
-                alert('Message sent successfully!');
-                this.reset();
-            } else {
-                // Display errors
-                Object.keys(formErrors).forEach(key => {
-                    const input = this.querySelector(`[name="${key}"]`);
-                    const errorMessage = document.createElement('div');
-                    errorMessage.classList.add('error-message');
-                    errorMessage.textContent = formErrors[key];
-                    input.parentNode.appendChild(errorMessage);
-                });
-            }
-        });
-
-        function validateForm(formData) {
-            const errors = {};
-
-            if (!formData.get('name')) {
-                errors.name = 'Name is required';
-            }
-
-            if (!formData.get('email')) {
-                errors.email = 'Email is required';
-            } else if (!isValidEmail(formData.get('email'))) {
-                errors.email = 'Please enter a valid email address';
-            }
-
-            if (!formData.get('message')) {
-                errors.message = 'Message is required';
-            }
-
-            return errors;
-        }
-
-        function isValidEmail(email) {
-            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-            return emailRegex.test(email);
-        }
-    </script>
-        </body>
-
-    </html>
+</body>
+</html>
